@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#0b2824">
+<meta name="theme-color" content="#151136">
 <meta name="description" content="Life Science Academy Android app — direct distribution preview for invited learners.">
 <title>Life Science Academy | Android App</title>
 <link rel="icon" type="image/webp" href="assets/life-science-academy-logo.webp">
@@ -30,10 +30,45 @@ details{background:white;border:1px solid var(--line);border-radius:13px;margin:
 .hero{padding:38px 0 42px}.hero-intro{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);align-items:center;gap:30px;margin-bottom:30px}.hero h1{font-size:clamp(30px,4.2vw,51px);max-width:800px;line-height:1.12;letter-spacing:-.04em}.hero-line{display:block;font-size:.64em;letter-spacing:-.025em;margin-top:10px}.hero .intro{font-size:16px;margin:15px 0 0}.hero-actions{min-width:0}.hero-actions .download{width:100%;max-width:none}.secondary-action{display:block;border:1px solid #759d8e;border-radius:12px;padding:10px 16px;color:white;text-align:center;text-decoration:none;font-weight:700;margin-top:10px}.secondary-action:hover{background:#ffffff0d}.hero-actions .small-note{line-height:1.55}.hero-art,.visual-panel figure{margin:0;min-width:0}.banner-link{display:block;overflow:hidden;border-radius:18px;background:#eaf0ea;line-height:0}.showcase-image{display:block;width:100%;height:auto;aspect-ratio:1439/810;object-fit:contain}.hero-art .banner-link{border:1px solid #ffffff35;box-shadow:0 16px 35px #0003}.hero-art figcaption,.visual-panel figcaption{font-size:11px;margin:10px 2px 0;color:var(--muted)}.hero-art figcaption{color:#bed4c8}.roadmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:25px;border-top:1px solid #ffffff26;padding-top:20px}.roadmap>div{display:flex;flex-direction:column;padding:4px 19px;border-right:1px solid #ffffff24}.roadmap>div:last-child{border-right:0}.roadmap strong{font-size:clamp(20px,3vw,30px);font-weight:800;color:#e7faef;line-height:1.18;letter-spacing:-.035em}.roadmap span{color:#b6d2c2;font-size:12px;margin-top:5px}.section-kicker{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--green);font-weight:800;margin:0 0 9px}.showcase-intro{margin-bottom:24px}.showcase-intro>p:last-child{color:var(--muted);max-width:780px}.showcase-stack{display:grid;gap:28px;margin-bottom:52px}.visual-panel{background:white;border:1px solid var(--line);border-radius:24px;padding:clamp(15px,3vw,28px);margin:0;scroll-margin-top:18px;box-shadow:0 10px 30px #13342b07}.visual-copy{max-width:850px;margin-bottom:20px}.visual-copy h2{font-size:clamp(23px,3vw,34px);margin-bottom:9px}.visual-copy>p:last-child{margin:0;color:var(--muted);font-size:15px}.visual-panel .banner-link{border:1px solid #dde8e0}.visual-panel figcaption{margin-bottom:1px}.visual-panel:nth-child(even){background:#fcfdfb}
 @media(max-width:820px){.hero-intro{grid-template-columns:1fr;gap:20px}.hero-actions{max-width:450px}.hero h1{font-size:clamp(33px,6vw,48px)}.hero{padding:29px 0 32px}.top-nav{gap:13px}.showcase-stack{gap:20px}}
 @media(max-width:560px){.top{flex-wrap:wrap;gap:11px}.top-nav{width:100%;justify-content:space-around;border-top:1px solid #ffffff24;padding-top:11px;font-size:12px}.hero h1{font-size:32px}.hero-line{font-size:.63em}.hero .intro{font-size:14px}.hero-intro{margin-bottom:22px}.roadmap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}.roadmap>div:nth-child(2){border-right:0}.roadmap>div{padding:3px 12px}.roadmap strong{font-size:25px}.banner-link{border-radius:11px}.visual-panel{border-radius:17px;padding:14px}.visual-copy{margin-bottom:15px}.visual-copy>p:last-child{font-size:14px}.showcase-stack{margin-bottom:34px}.hero-actions .small-note{font-size:11px}}
+
+/* Academy heritage palette — inspired by the supplied navy, gold and cream reference. */
+:root{--ink:#17132e;--muted:#514f62;--paper:#fbf7ed;--green:#24368a;--line:#e3d8bc;--white:#fffdf8;--mint:#f8edce;--dark:#151136;--navy:#151136;--royal:#202e8e;--gold:#e9be2b;--gold-deep:#8a620a;--cream:#fbf6e9}
+body{background:var(--paper)}
+header{background:linear-gradient(115deg,#fffdf6 0%,#f5ecd6 65%,#e9d9b6 100%);color:var(--ink);border-top:6px solid var(--gold);border-bottom:0}
+.top{padding:18px 0;gap:14px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:clamp(23px,3vw,32px);letter-spacing:-.025em;color:#151136;font-weight:800;line-height:1.12;gap:15px}
+.brand-logo{width:65px;height:65px;border-radius:15px;box-shadow:0 3px 12px #15113615}
+.brand-text{display:block}
+.brand .brand-subtitle{display:block;text-align:left;margin-top:6px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:650;color:#725411;font-size:12px;line-height:1.4;letter-spacing:.025em}
+.nav-band{background:linear-gradient(95deg,#100d29,#211b48 55%,#100d29);border-top:2px solid #c8a34a;border-bottom:1px solid #d5b05070}
+.top-nav{display:flex;align-items:center;justify-content:flex-start;gap:0;padding:0;min-height:48px;border:0;width:min(1120px,calc(100% - 40px))}
+.top-nav a{display:block;color:#f9f5e9;text-decoration:none;padding:13px 21px;font-size:13px;line-height:1.5;border-bottom:3px solid transparent}
+.top-nav a:first-child{padding-left:0}
+.top-nav a:hover,.top-nav a:focus-visible{color:#ffdc68;border-bottom-color:#e9be2b;text-decoration:none}
+.hero{background:radial-gradient(ellipse at 76% 15%,#3345a6 0%,transparent 62%),linear-gradient(155deg,#151136 0%,#202e8e 62%,#172567 100%);color:#fffdf6}
+.eyebrow{color:#f6cf55}.hero h1 span{color:#ffe084}.hero .intro{color:#eeeffb}
+.hero-actions .download{background:linear-gradient(120deg,#f5d766,#e7b82b);color:#201735;opacity:1;border:1px solid #ffe189;box-shadow:0 3px 12px #0002}
+.hero-actions .download:disabled{cursor:not-allowed}
+.secondary-action{border-color:#d8c16f;color:#fff8e6}.secondary-action:hover{background:#ffffff15}
+.small-note,.hero-art figcaption{color:#e2e5f9}
+.hero-art .banner-link{border:1px solid #e7c964;box-shadow:0 16px 35px #090c2d44}
+.roadmap{border-top-color:#ecd16d66}.roadmap>div{border-right-color:#e0c55c44}.roadmap strong{color:#ffe18b}.roadmap span{color:#eef0fe}
+.section-kicker{color:#85600c}
+h2{color:#1b214f}.hero h1{color:#fffdf6}
+.card,details,.visual-panel{background:#fffdf8;border-color:var(--line);box-shadow:0 5px 20px #231c3c08}
+.visual-panel:nth-child(even){background:#f8f0dd}
+.visual-panel .banner-link{border-color:#dfd2b2}.banner-link{background:#f4ead2}
+.ico{background:#f6e9bd;color:#253585}
+.release .hint{background:#f6edd7}
+.notice{background:#fff4d4;border-color:#dfc77c;color:#51421f}
+footer{background:#151136;color:#e5e4ef;border-top:3px solid #d8b248}
+.footer-row strong{color:#fff4d4}.footer-links a{color:#ffe28a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#c28d16}
+@media(max-width:560px){.top{padding:13px 0;flex-wrap:nowrap}.brand{font-size:22px;gap:11px}.brand-logo{width:49px;height:49px;border-radius:11px}.brand .brand-subtitle{font-size:10px;margin-top:4px}.top-nav{width:calc(100% - 28px);justify-content:space-between;gap:0;min-height:42px;padding:0;border:0}.top-nav a,.top-nav a:first-child{padding:11px 10px;font-size:12px}.hero .intro{color:#eeeffb}}
 </style>
 </head>
 <body>
-<header><div class="wrap top"><div class="brand"><img class="brand-logo" src="assets/life-science-academy-logo.webp" alt="" width="58" height="58" decoding="async"><span>Life Science Academy</span></div><nav class="top-nav" aria-label="Main navigation"><a href="#benefits">Features</a><a href="#curriculum">Syllabus</a><a href="#download">Download</a></nav></div></header>
+<header><div class="wrap top"><div class="brand"><img class="brand-logo" src="assets/life-science-academy-logo.webp" alt="" width="58" height="58" decoding="async"><span class="brand-text">Life Science Academy<small class="brand-subtitle">CSIR NET &amp; All State SETs</small></span></div></div><div class="nav-band"><nav class="wrap top-nav" aria-label="Main navigation"><a href="#benefits">Features</a><a href="#curriculum">Syllabus</a><a href="#download">Download</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="hero-intro"><div><p class="eyebrow">Learn · Understand · Master</p><h1>Life Science Academy<span class="hero-line">CSIR NET &amp; All State SETs</span></h1><p class="intro">A structured learning companion for Life Sciences and Biotechnology — from core concepts to exam-oriented practice.</p></div><div class="hero-actions"><button class="download" type="button" disabled aria-describedby="download-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Download Android App</button><a class="secondary-action" href="#curriculum">Explore the curriculum</a><p id="download-note" class="small-note">Release preview. APK download will be available after an approved release is connected.</p></div></div><figure class="hero-art"><a class="banner-link" href="assets/hero-banner.webp" target="_blank" rel="noopener" aria-label="Open hero preview at full size"><img class="showcase-image" src="assets/hero-banner.webp" width="1439" height="810" fetchpriority="high" decoding="async" alt="Life Science Academy study app: structured curriculum, offline chapters, free Unit 1, progress, bookmarks and search."></a><figcaption>App feature preview · tap or click the image to enlarge.</figcaption></figure><div class="roadmap" aria-label="Curriculum roadmap"><div><strong>14</strong><span>Units</span></div><div><strong>97</strong><span>Subunits</span></div><div><strong>723</strong><span>Planned topics</span></div><div><strong>Unit 1</strong><span>Free preview</span></div></div></div></div>
 <main class="wrap">
 <div class="showcase-intro"><p class="section-kicker">A closer look</p><h2>Discover your study companion</h2><p>Explore the learning experience with these app feature previews. The exact content and interface can vary by release.</p></div><div class="showcase-stack"><section class="visual-panel" id="benefits" aria-labelledby="benefits-heading"><div class="visual-copy"><p class="section-kicker">01 / Learning resources</p><h2 id="benefits-heading">Everything you need to study with purpose</h2><p>Detailed notes, original scientific illustrations, quantitative examples, explained practice questions, revision aids and active recall — arranged for exam-focused learning.</p></div><figure><a class="banner-link" href="assets/benefits-banner.webp" target="_blank" rel="noopener" aria-label="Open benefits preview at full size"><img class="showcase-image" src="assets/benefits-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Benefits preview showing textbook-style notes, diagrams, worked questions, revision tools, search and offline reading."></a><figcaption>App feature preview · open full size to read details.</figcaption></figure></section>
