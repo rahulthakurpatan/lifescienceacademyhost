@@ -1,0 +1,28 @@
+name: Mirror exact signed 4.1 release into hosting repository
+on:
+  push:
+    branches: [release/mirror-4.1]
+    paths: ['.github/workflows/mirror-4-1.yml']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/release/mirror-4.1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: rahulthakurpatan/lifescienceacademyhost
+    steps:
+      - name: Verify exact released APK and publish unchanged
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/lsa-mirror"
+          cd "$RUNNER_TEMP/lsa-mirror"
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://github.com/rahulthakurpatan/lifescienceacademyapp/releases/download/v4.1-direct-preview/LSA-4.1-Signed.apk' -o LSA-4.1-Signed.apk
+          test "$(stat -c %s LSA-4.1-Signed.apk)" = 61226209
+          printf '%s  %s\n' '54a29da6d19a4185aa03a982923059c18a6483a9da3639038fe7af102d56964d' LSA-4.1-Signed.apk | sha256sum -c -
+          sha256sum LSA-4.1-Signed.apk > SHA256SUMS.txt
+          if gh release view v4.1-direct-preview >/dev/null 2>&1; then echo 'Existing release; refusing overwrite'; exit 1; fi
+          gh release create v4.1-direct-preview LSA-4.1-Signed.apk SHA256SUMS.txt --target ee5dfd14ed0a9d01bd6f548bb241f247acb8f00c --title 'Life Science Academy 4.1 — Signed Preview' --notes 'Official direct distribution preview. Exact permanently signed non-debuggable 4.1 APK, versionCode 16. SHA-256 verified. No rebuild or re-signing. Device/payment acceptance testing is not fully verified.' --prerelease
+          gh release view v4.1-direct-preview --json tagName,assets,isDraft,isPrerelease
