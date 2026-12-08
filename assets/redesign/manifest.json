@@ -1,0 +1,10 @@
+{
+  "benefits": {
+    "mobile": "benefits-mobile.webp",
+    "desktop": "benefits-desktop.webp"
+  },
+  "study": {
+    "mobile": "study-mobile.webp",
+    "desktop": "study-mobile.webp"
+  }
+}
