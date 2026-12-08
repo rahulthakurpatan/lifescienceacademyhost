@@ -48,6 +48,21 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
 .mobile-landing-frame .hero-hit:active{background:#ffffff24}
 }
 
+
+/* Intro content refinement — mobile-first */
+.intro-band{background:linear-gradient(150deg,#fff 0%,#f5faf7 100%);border-bottom:1px solid #dce8e1}
+.intro-copy{min-width:0}.intro-copy .eyebrow{letter-spacing:.12em;margin-bottom:13px}
+.intro-copy h1{font-size:clamp(38px,5.4vw,66px);line-height:1.05;letter-spacing:-.045em}
+.intro-exams{font-size:clamp(19px,2.5vw,30px);font-weight:750;letter-spacing:-.025em;color:#167342;margin:12px 0 18px;line-height:1.2}
+.intro-copy .intro{margin:0;font-size:clamp(15px,1.3vw,18px);line-height:1.7;color:#3b5167;max-width:65ch}
+.intro-copy .intro-secondary{margin-top:12px}
+.intro-pillars{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid #dce6e2;border-bottom:1px solid #dce6e2}
+.intro-pillars li{min-width:0;display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14px;color:#183550}.intro-pillars li+li{border-top:1px solid #dce6e2}.intro-pillars span{color:#187443;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.05em}
+.intro-free{display:flex;align-items:flex-start;gap:12px;background:#edf6ef;border:1px solid #d0e6d5;border-radius:12px;padding:14px;color:#185f39}.intro-free svg{flex-shrink:0;margin-top:2px}.intro-free strong{font-size:16px;line-height:1.3}.intro-free p{font-size:14px;line-height:1.55;margin:4px 0 0;color:#395a48}
+@media(min-width:641px){.intro-pillars{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.intro-pillars li{align-items:flex-start;flex-direction:column;padding:12px 0;line-height:1.4}.intro-pillars li+li{border-top:0;border-left:1px solid #dce6e2;padding-left:12px}}
+@media(min-width:900px){.intro-grid{row-gap:26px}.intro-copy{grid-column:1;grid-row:1}.hero-art{align-self:center}.hero-actions{grid-row:2}}
+@media(max-width:640px){.intro-copy h1{font-size:clamp(36px,10vw,50px)}.intro-band{padding-block:28px}.intro-grid{gap:18px}.intro-exams{margin-bottom:16px}}
+
 </style>
 </head>
 <body id="home">
@@ -62,7 +77,19 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
 <a class="hero-hit hero-download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.1-direct-preview/LSA-4.1-Signed.apk" aria-label="Download the official signed Android app"></a>
 </figure>
 </section>
-<section class="intro-band wrap" aria-labelledby="intro-title"><div class="intro-grid"><div><p class="eyebrow">Your life science study companion</p><h1 id="intro-title">Learn. Understand. Master.<span>CSIR NET &amp; All State SETs</span></h1><p class="intro">A structured learning companion for Life Sciences and Biotechnology — from core concepts to exam-oriented practice. Explore Unit 1 free, without signing in.</p></div><figure class="hero-art"><img src="assets/hero-banner.webp" width="1439" height="810" alt="Life Science Academy app overview" fetchpriority="high" decoding="async"><figcaption>App overview · preview illustration</figcaption></figure><div class="hero-actions"><a class="download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.1-direct-preview/LSA-4.1-Signed.apk" aria-describedby="download-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Download Android App</a><a class="secondary-action" href="#curriculum">Explore the curriculum</a><p id="download-note" class="small-note">Version 4.1 · 61.23 MB · Signed preview APK. Android may show its own security confirmation.</p></div></div></section>
+<section class="intro-band wrap" aria-labelledby="intro-title"><div class="intro-grid"><div class="intro-copy">
+<p class="eyebrow">Your life science study companion</p>
+<h1 id="intro-title">Learn. Understand.<br>Master.</h1>
+<p class="intro-exams">CSIR NET &amp; All State SETs</p>
+<p class="intro">Prepare for Life Sciences and Biotechnology with a structured approach that goes beyond memorisation. Build strong scientific foundations, understand complex concepts and develop the analytical skills needed for competitive examinations.</p>
+<p class="intro intro-secondary">Explore detailed study notes, scientific diagrams, explained Part B &amp; Part C questions and focused revision resources — all organised into a clear, topic-wise learning journey. Study at your own pace, even offline with packaged content.</p>
+<ul class="intro-pillars" aria-label="Learning priorities">
+<li><span aria-hidden="true">01</span><strong>Concept clarity</strong></li>
+<li><span aria-hidden="true">02</span><strong>Exam-oriented practice</strong></li>
+<li><span aria-hidden="true">03</span><strong>Independent learning</strong></li>
+</ul>
+<div class="intro-free"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 5c3-1 6 0 9 2 3-2 6-3 9-2v14c-3-1-6 0-9 2-3-2-6-3-9-2z"/></svg><div><strong>Start learning for free.</strong><p>Explore Unit 1 without signing in. Experience the learning material before you decide to subscribe.</p></div></div>
+</div><figure class="hero-art"><img src="assets/hero-banner.webp" width="1439" height="810" alt="Life Science Academy app overview" fetchpriority="high" decoding="async"><figcaption>App overview · preview illustration</figcaption></figure><div class="hero-actions"><a class="download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.1-direct-preview/LSA-4.1-Signed.apk" aria-describedby="download-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Download Android App</a><a class="secondary-action" href="#curriculum">Explore the curriculum</a><p id="download-note" class="small-note">Version 4.1 · 61.23 MB · Signed preview APK. Android may show its own security confirmation.</p></div></div></section>
 <div class="wrap roadmap" aria-label="Curriculum roadmap"><div><strong>14</strong><span>Units</span></div><div><strong>97</strong><span>Subunits</span></div><div><strong>723</strong><span>Planned topics</span></div><div><strong>Unit 1</strong><span>Free preview</span></div></div>
 <section class="wrap band light-band" id="features"><div class="heading"><p class="kicker">Built for serious preparation</p><h2>Everything you need to study with purpose</h2><p>Study from foundations to examination-level reasoning.</p></div><div class="features">
 <article class="card"><span class="ico" aria-hidden="true">▤</span><h3>Structured notes</h3><p>Chapter-based explanations organised around the Academy curriculum.</p></article>
