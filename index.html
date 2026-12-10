@@ -73,6 +73,9 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
 @media(min-width:900px){.feature-detail-grid{gap:20px}.feature-detail{padding:24px}.feature-detail ul{margin-top:auto;padding-top:14px}.feature-detail p{padding-bottom:18px}}
 @media(max-width:640px){.feature-detail{padding:18px}.feature-detail h3{font-size:19px}#features .heading p:not(.kicker){font-size:15px}}
 
+
+/* Desktop curriculum banner: keep the full 16:9 illustration readable without cropping. */
+@media(min-width:900px){#curriculum .visual-grid{grid-template-columns:minmax(0,1fr);gap:24px}#curriculum .visual-copy{max-width:900px}#curriculum .visual-grid figure[data-banner="curriculum"]{width:100%;max-width:none;justify-self:stretch}#curriculum .banner-link img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}}
 </style>
 </head>
 <body id="home">
