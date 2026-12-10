@@ -8,3 +8,6 @@ Source: `_blog/posts/<slug>.json` (copy an existing post). Categories: `_blog/ca
 4. Shared navigation/footer: assets/js/header.js and footer.js. Blog layout: assets/css/blog.css. Homepage styles remain independent.
 
 Analytics and Search Console: add a real verified property and measurement ID only when supplied and authorised. No tracking script or fabricated ID is included. Check mobile and desktop in browser and use PageSpeed Insights after deploy; indexing is not guaranteed.
+
+## Automated CI
+The Blog SEO validation workflow checks generated outputs, internal links, anchors, sitemap canonical URLs and JSON-LD on pushes and pull requests. It does not change the existing GitHub Pages deployment source or silently publish unreviewed content. Run the generator before committing.

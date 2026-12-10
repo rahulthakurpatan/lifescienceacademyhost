@@ -52,6 +52,22 @@ const categories=read("_blog/categories.json");
 const posts=fs.readdirSync(path.join(root,"_blog/posts")).filter(x=>x.endsWith(".json")).sort().map(x=>read("_blog/posts/"+x));
 for(const p of posts)if(!fs.existsSync(path.join(root,p.image.slice(1))))throw Error("Missing image: "+p.image);
 const outputs=render(posts,categories);
+// Validate generated page links and metadata before writing anything.
+for(const [file,html] of Object.entries(outputs)){
+ if(!file.endsWith(".html"))continue;
+ const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+ if(!canonical||!outputs["sitemap.xml"].includes("<loc>"+canonical+"</loc>"))throw Error("Canonical missing from sitemap: "+file);
+ if((html.match(/<h1(?:\s[^>]*)?>/gi)||[]).length!==1)throw Error("Expected one H1: "+file);
+ const schema=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+ if(!schema)throw Error("Missing schema: "+file);JSON.parse(schema[1]);
+ for(const m of html.matchAll(/(?:href|src)="(\/(?!\/)[^"]*)"/g)){
+  const [pathname,anchor]=m[1].split("#");const local=pathname.split("?")[0];if(!local||local.includes(".."))throw Error("Unsafe local link: "+m[1]);
+  const target=local.endsWith("/")?local.slice(1)+"index.html":local.slice(1);
+  if(!Object.hasOwn(outputs,target)&&!fs.existsSync(path.join(root,target)))throw Error("Broken local link: "+file+" -> "+m[1]);
+  if(anchor&&target.endsWith(".html")){const linked=outputs[target]??fs.readFileSync(path.join(root,target),"utf8");if(!linked.includes('id="'+anchor+'"')&&!linked.includes("id='"+anchor+"'"))throw Error("Missing anchor: "+file+" -> "+m[1]);}
+ }
+ for(const m of html.matchAll(/href="#([^"]+)"/g))if(!html.includes('id="'+m[1]+'"')&&!html.includes("id='"+m[1]+"'"))throw Error("Broken same-page anchor: "+file+" #"+m[1]);
+}
 const manifest="_blog/generated.json";
 outputs[manifest]=JSON.stringify(Object.keys(outputs).sort(),null,2)+"\n";
 const prior=fs.existsSync(path.join(root,manifest))?read(manifest):[];
