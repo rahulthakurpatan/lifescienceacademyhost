@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lifescienceacademy.org.in/sitemap.xml
