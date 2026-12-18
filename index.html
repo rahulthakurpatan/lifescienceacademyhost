@@ -119,6 +119,39 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
 #benefits .banner-link img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}
 #benefits .price-panel{margin-top:18px}
 }
+
+/* Homepage 14-unit animated curriculum showcase */
+.unit-showcase-section{background:#f3f7f5;border-top:1px solid #dce8e1;border-bottom:1px solid #dce8e1}
+.unit-section-heading{max-width:900px;margin:0 auto 30px;text-align:center}
+.unit-section-heading h2{color:#082445;font-size:clamp(30px,4vw,48px);letter-spacing:-.04em}
+.unit-section-heading>p:not(.kicker){color:#4b6076;font-size:clamp(15px,1.4vw,18px);line-height:1.7;margin:0 auto;max-width:760px}
+.unit-proof{display:flex;justify-content:center;gap:12px 28px;flex-wrap:wrap;margin-top:22px}
+.unit-proof span{font-size:13px;color:#4b6076}.unit-proof strong{font-size:18px;color:#176b42;margin-right:5px}
+.unit-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.unit-showcase{min-width:0;overflow:hidden;background:#fff;border:1px solid #dbe5e3;border-radius:17px;box-shadow:0 5px 20px #08244508;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.unit-showcase:hover{transform:translateY(-3px);box-shadow:0 12px 28px #08244512}
+.unit-showcase.unit-free{border:2px solid #8acb9b;box-shadow:0 8px 26px #176b4214}
+.unit-art{background:#e8eff2;overflow:hidden;aspect-ratio:16/9}
+.unit-art img{width:100%;height:100%;object-fit:cover;display:block}
+.unit-body{padding:18px 19px 19px;display:flex;flex-direction:column;flex:1}
+.unit-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;letter-spacing:.09em;font-weight:800;color:#61758a}
+.unit-free-pill{background:#e8f5eb;color:#176b42;border-radius:99px;padding:5px 9px;letter-spacing:.04em}
+.unit-type{color:#738597}
+.unit-body h3{font-size:21px;line-height:1.28;color:#082445;margin:12px 0 8px;letter-spacing:-.02em}
+.unit-description{font-size:14px;line-height:1.65;color:#42576d;margin:0}
+.unit-topics{font-size:12px;line-height:1.65;color:#345b48;background:#f2f7f3;border-radius:10px;padding:11px 12px;margin:15px 0 16px}
+.unit-topics strong{display:inline-block;color:#176b42;margin-bottom:3px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.unit-action{margin-top:auto;min-height:45px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border:1px solid #cbded0;border-radius:9px;color:#176b42;text-decoration:none;font-size:13px;font-weight:800;background:#fff}
+.unit-action:hover{background:#edf6ef;border-color:#8fc6a0}
+.unit-bottom-cta{margin-top:28px;padding:22px 24px;background:#082445;border-radius:16px;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.unit-bottom-cta strong{font-size:19px}.unit-bottom-cta p{margin:5px 0 0;color:#d2e1ef;font-size:13px;line-height:1.55}
+.unit-bottom-cta>a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 17px;background:#a8e332;border-radius:9px;color:#102746;text-decoration:none;font-size:13px;font-weight:850;white-space:nowrap}
+.unit-disclaimer{font-size:11px;line-height:1.6;color:#64788a;margin:14px 0 0}
+@media(min-width:900px){.unit-showcase-section .wrap{max-width:1320px}.unit-body{padding:20px}.unit-description{font-size:14px}}
+@media(max-width:899px){.unit-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@media(max-width:640px){.unit-showcase-section .wrap{padding-inline:14px}.unit-section-heading{text-align:left;margin-bottom:22px}.unit-section-heading h2{font-size:30px}.unit-section-heading>p:not(.kicker){font-size:14px}.unit-proof{justify-content:flex-start;gap:8px 16px}.unit-proof span{font-size:12px}.unit-proof strong{font-size:16px}.unit-showcase-grid{grid-template-columns:1fr;gap:14px}.unit-showcase{display:grid;grid-template-columns:38% minmax(0,1fr);border-radius:14px}.unit-art{height:100%;min-height:100%;aspect-ratio:auto;align-self:stretch}.unit-art img{height:100%;min-height:100%;object-fit:cover}.unit-body{padding:12px;min-width:0}.unit-meta{font-size:9px;letter-spacing:.06em;flex-wrap:wrap}.unit-free-pill{padding:3px 6px}.unit-body h3{font-size:16px;margin:8px 0 6px}.unit-description{font-size:12px;line-height:1.48}.unit-topics{font-size:10px;line-height:1.45;padding:8px;margin:9px 0}.unit-topics strong{font-size:9px}.unit-action{min-height:38px;padding:7px 9px;font-size:11px}.unit-bottom-cta{display:block;padding:18px;margin-top:20px}.unit-bottom-cta strong{font-size:17px}.unit-bottom-cta>a{width:100%;margin-top:14px}.unit-disclaimer{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.unit-showcase{transition:none}.unit-showcase:hover{transform:none}}
+
 </style>
 </head>
 <body id="home">
@@ -157,6 +190,149 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
 <section class="section-shell " id="benefits"><div class="wrap band"><div class="visual-grid "><div class="visual-copy"><p class="kicker">01 / Premium learning</p><h2>Complete premium benefits</h2><p>Detailed scientific notes, visual explanations, practice and revision resources, with offline reading for packaged chapters.</p><div class="price-panel"><strong>₹299</strong><span>12 months premium access · planned single payment</span></div><a class="inline-link" href="#download">Explore Unit 1 free</a></div><figure data-banner="benefits"><a class="banner-link" href="assets/benefits-banner.webp" target="_blank" rel="noopener" aria-label="Open 01 / Premium learning illustration at full size"><img src="assets/benefits-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Complete premium benefits — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
 <section class="section-shell alt" id="study"><div class="wrap band"><div class="visual-grid reverse"><div class="visual-copy"><p class="kicker">02 / Smart study</p><h2>Smart study. Deeper understanding.</h2><p>Learn from detailed explanations, scientific illustrations, Part B and Part C practice and revision material.</p><ul class="mini-list"><li>Chapter-wise navigation and reading tools</li><li>Practice questions with explanations</li><li>Offline reading of packaged chapters</li></ul></div><figure data-banner="study"><a class="banner-link" href="assets/study-banner.webp" target="_blank" rel="noopener" aria-label="Open 02 / Smart study illustration at full size"><img src="assets/study-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Smart study. Deeper understanding. — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
 <section class="section-shell " id="curriculum"><div class="wrap band"><div class="visual-grid "><div class="visual-copy"><p class="kicker">03 / Structured syllabus</p><h2>A clear path through the syllabus.</h2><p>Navigate the planned 14-unit, 97-subunit, 723-topic curriculum. Unit 1 is available for evaluation before subscribing.</p><a class="inline-link" href="#download">Explore the app</a></div><figure data-banner="curriculum"><a class="banner-link" href="assets/syllabus-banner.webp" target="_blank" rel="noopener" aria-label="Open 03 / Structured syllabus illustration at full size"><picture><source media="(min-width: 900px)" srcset="assets/redesign/syllabus-desktop.webp"><img src="assets/syllabus-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="A clear path through the syllabus. — illustrative app preview"></picture></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
+<section class="unit-showcase-section" id="unit-roadmap" aria-labelledby="unit-roadmap-title">
+ <div class="wrap band">
+  <div class="unit-section-heading">
+   <p class="kicker">Explore the curriculum · 14 learning areas</p>
+   <h2 id="unit-roadmap-title">A closer look at every Life Science unit.</h2>
+   <p>Move from molecular foundations to whole-organism biology, ecology, computational approaches and modern biotechnology. Each unit below introduces the subject area and the concepts it brings together.</p>
+   <div class="unit-proof"><span><strong>14</strong> curriculum units</span><span><strong>97</strong> planned subunits</span><span><strong>723</strong> planned topics</span></div>
+  </div>
+  <div class="unit-showcase-grid">
+<article class="unit-showcase unit-free">
+  <div class="unit-art"><img src="/assets/units/unit_01_molecules.webp" alt="Life Science Academy Unit 01: Molecules" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 01</span><span class="unit-free-pill">START FREE</span></div>
+   <h3>Molecules</h3><p class="unit-description">The molecular foundation of life—how chemical structures, interactions and energy transformations make biological systems possible. This unit builds the language needed to understand processes at cellular and organismal levels.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Water, pH and buffers · Biomolecules and macromolecules · Enzymes, bioenergetics and metabolism</p>
+   <a class="unit-action" href="/download/#download">Explore Unit 1 free <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_02_cellular_organization.webp" alt="Life Science Academy Unit 02: Cellular Organization" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 02</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Cellular Organization</h3><p class="unit-description">Explore how cells are built, organized and maintained. Understand the relationship between cellular architecture, organelles, membranes and the dynamic cytoskeleton.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Membranes and transport · Organelles and cell structure · Cytoskeleton, cell cycle and cellular organization</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_03_fundamental_processes.webp" alt="Life Science Academy Unit 03: Fundamental Processes" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 03</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Fundamental Processes</h3><p class="unit-description">Study the core mechanisms that preserve, express and regulate genetic information, connecting DNA, RNA and protein function with cellular activity.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>DNA replication and repair · Transcription and translation · Gene regulation and protein processing</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_04_cell_signaling.webp" alt="Life Science Academy Unit 04: Cell Signaling" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 04</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Cell Signaling</h3><p class="unit-description">Understand how cells receive, interpret and respond to information. Follow signaling pathways from receptors and second messengers to coordinated cellular responses.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Receptors and signaling molecules · Second messengers and pathways · Cell cycle control, apoptosis and communication</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_05_developmental_biology.webp" alt="Life Science Academy Unit 05: Developmental Biology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 05</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Developmental Biology</h3><p class="unit-description">Discover how a single cell gives rise to an organized organism. Explore the principles that guide pattern formation, cell fate decisions, differentiation and development.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Gametogenesis and fertilization · Embryonic patterning and organogenesis · Stem cells, differentiation and development</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_06_plant_physiology.webp" alt="Life Science Academy Unit 06: Plant Physiology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 06</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Plant Physiology</h3><p class="unit-description">Examine how plants acquire resources, transport materials, grow and respond to their environment through integrated physiological systems.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Water relations and mineral nutrition · Photosynthesis and respiration · Plant growth regulators and stress responses</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_07_animal_physiology.webp" alt="Life Science Academy Unit 07: Animal Physiology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 07</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Animal Physiology</h3><p class="unit-description">Explore the integrated functions that sustain animal life, from cellular physiology to organ systems, homeostasis and responses to internal and external change.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Neural and endocrine regulation · Circulation, respiration and excretion · Digestion, immunity and homeostasis</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_08_inheritance_biology.webp" alt="Life Science Academy Unit 08: Inheritance Biology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 08</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Inheritance Biology</h3><p class="unit-description">Build a strong understanding of how biological information passes across generations and how genetic variation arises, is inherited and can be analyzed.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Mendelian and non-Mendelian inheritance · Linkage, mapping and chromosomes · Population, quantitative and molecular genetics</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_09_diversity_of_life.webp" alt="Life Science Academy Unit 09: Diversity of Life" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 09</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Diversity of Life</h3><p class="unit-description">Survey the breadth of biological diversity and the principles used to compare, classify and understand relationships among major groups of organisms.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Microbial and protistan diversity · Plant and fungal groups · Animal diversity, systematics and classification</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_10_ecology_behavioural_biology.webp" alt="Life Science Academy Unit 10: Ecology & Behavioural Biology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 10</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Ecology & Behavioural Biology</h3><p class="unit-description">Understand how organisms interact with one another and with their surroundings, from behavioural adaptations to populations, communities and ecosystems.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Behaviour and adaptations · Population and community ecology · Ecosystems, conservation and environmental change</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_11_bioinformatics_computational_biology.webp" alt="Life Science Academy Unit 11: Bioinformatics & Computational Biology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 11</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Bioinformatics & Computational Biology</h3><p class="unit-description">Learn how computational approaches help organize, compare and interpret biological information, turning large datasets into meaningful biological insight.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Biological databases and sequence analysis · Alignment, phylogeny and genomics · Structural and systems-level analysis</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_12_biochemical_engineering_industrial_biotechnology.webp" alt="Life Science Academy Unit 12: Biochemical Engineering & Industrial Biotechnology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 12</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Biochemical Engineering & Industrial Biotechnology</h3><p class="unit-description">Explore how biological systems and biochemical reactions are translated into controlled processes for research, manufacturing and industrial applications.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Bioreactors and process design · Fermentation and downstream processing · Scale-up, kinetics and industrial production</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_13_advances_in_biotechnology.webp" alt="Life Science Academy Unit 13: Advances in Biotechnology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 13</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Advances in Biotechnology</h3><p class="unit-description">Examine modern biotechnology tools and their applications in agriculture, medicine, industry and research, alongside the principles behind their use.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Recombinant DNA and genetic engineering · Genome editing and molecular tools · Applications in health, agriculture and industry</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+<article class="unit-showcase">
+  <div class="unit-art"><img src="/assets/units/unit_14_methods_in_biology.webp" alt="Life Science Academy Unit 14: Methods in Biology" width="960" height="540" loading="lazy" decoding="async"></div>
+  <div class="unit-body">
+   <div class="unit-meta"><span>UNIT 14</span><span class="unit-type">CURRICULUM</span></div>
+   <h3>Methods in Biology</h3><p class="unit-description">Build familiarity with the experimental and analytical methods used to investigate biological questions, evaluate evidence and interpret research findings.</p>
+   <p class="unit-topics"><strong>Explore key areas</strong><br>Microscopy and imaging · Molecular, biochemical and immunological techniques · Separation, analysis and experimental design</p>
+   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+  </div>
+ </article>
+  </div>
+  <div class="unit-bottom-cta">
+   <div><strong>Start your preparation with a free preview.</strong><p>Explore Unit 1 in the Android app without signing in. Premium access is required for other restricted content.</p></div>
+   <a href="/download/">Download Life Science Academy <span aria-hidden="true">→</span></a>
+  </div>
+  <p class="unit-disclaimer">This is a curriculum overview. Detailed chapter availability and access may vary by app release; the descriptions introduce subject areas and are not a claim that every listed topic is currently published.</p>
+ </div>
+</section>
 <section class="section-shell alt" id="profile"><div class="wrap band"><div class="visual-grid reverse"><div class="visual-copy"><p class="kicker">04 / Student dashboard</p><h2>Track your progress.</h2><p>Keep track of your learning journey, select your target examination and review your access in the app.</p><p class="preview-label" style="margin-top:12px">Progress and access screens may vary by release.</p></div><figure data-banner="progress"><a class="banner-link" href="assets/profile-banner.webp" target="_blank" rel="noopener" aria-label="Open 04 / Student dashboard illustration at full size"><img src="assets/profile-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Track your progress. — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
 <section class="wrap band light-band" id="download"><div class="heading"><p class="kicker">Official distribution</p><h2>Download &amp; installation</h2><p>Download the permanently signed Android 4.5.1 release directly from the official GitHub release.</p></div><div class="split"><article class="card release"><h3>Android release</h3><dl><div><dt>Distribution</dt><dd>Direct APK</dd></div><div><dt>Release version</dt><dd>4.5.1 (21)</dd></div><div><dt>APK size</dt><dd>95.59 MB</dd></div><div><dt>Availability</dt><dd>Signed production build</dd></div><div><dt>SHA-256 checksum</dt><dd><a href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/SHA256SUMS.txt">SHA256SUMS.txt</a></dd></div></dl><a class="download release-download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">Download App · 95.59 MB</a><p class="hint">Verified permanent signature. SHA-256:<br><code class="apk-hash">f03c22f673ac25ec3be4dc7886047e74d9f48f29f0006e7cba6aa16f8172a432</code><br>V4.5.1 permanently signed production build. Review installation prompts carefully; subscription and online services require connectivity.</p></article><article class="card steps"><h3>How to install</h3><ol><li><strong>Download</strong> the signed Android APK using the official download button.</li><li><strong>Verify</strong> that the file came from the official Academy distribution source.</li><li><strong>Open</strong> the APK in your Android downloads and review the installation prompt.</li><li><strong>Install and launch</strong> only if you trust the source. Explore the free preview before subscribing.</li></ol><p class="warn">Android may request permission for the particular download source. Keep Play Protect enabled and do not ignore security warnings. Turn off source-specific install permission after installation if enabled.</p></article></div></section>
 <section class="wrap band white-band" id="faq"><div class="heading"><p class="kicker">Help &amp; information</p><h2>Frequently asked questions</h2></div><details><summary>Can I use the app without internet?</summary><p>Packaged chapters are intended for offline study. Sign-in, subscription activation and any online services require connectivity.</p></details><details><summary>Do I need to pay to explore the app?</summary><p>Unit 1 is designed to be available without sign-in. Premium content requires the appropriate entitlement.</p></details><details><summary>How will I receive updates?</summary><p>Approved Android releases are provided through this distribution page. Updates must use the same package and signing identity.</p></details><details><summary>Is this download page private?</summary><p>This is a public direct-download preview. A private link by itself is not access control. Restricted distribution will require an authenticated download service or other access-controlled delivery.</p></details><aside class="notice"><strong>V4.5.1 signed release</strong>The signed APK is provided via GitHub Releases. This website collects no payment, account or personal information.</aside></section>
