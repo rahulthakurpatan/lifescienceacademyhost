@@ -5,6 +5,10 @@
   },
   "study": {
     "mobile": "study-mobile.webp",
-    "desktop": "study-mobile.webp"
+    "desktop": "study-banner.webp"
+  },
+  "curriculum": {
+    "mobile": "syllabus-banner.webp",
+    "desktop": "syllabus-desktop.webp"
   }
 }
