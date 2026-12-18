@@ -10,5 +10,9 @@
   "curriculum": {
     "mobile": "syllabus-banner.webp",
     "desktop": "syllabus-desktop.webp"
+  },
+  "progress": {
+    "mobile": "profile-banner.webp",
+    "desktop": "profile-banner.webp"
   }
 }
