@@ -169,6 +169,25 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
  .hero-side{order:2}
 }
 
+
+/* Mobile hero priority: show the Unit 01 thumbnail before any introductory copy. */
+@media(max-width:899px){
+ .intro-grid{display:flex;flex-direction:column;align-items:stretch;gap:18px}
+ .hero-side{order:-2!important;width:100%;margin:0;gap:12px}
+ .hero-side>.hero-art{order:0;width:100%;margin:0}
+ .hero-unit-link{display:block;width:100%;overflow:hidden;border-radius:16px;background:#eaf2ed}
+ .hero-side .hero-art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center;border-radius:16px;border:1px solid #d5e3da;background:#eaf2ed}
+ .hero-side .hero-art figcaption{position:static;display:block;margin:7px 2px 0;font-size:11px;line-height:1.45}
+ .intro-copy{order:-1!important;width:100%}
+ .hero-side>.hero-support{order:1;width:100%}
+ .hero-actions{order:2!important;width:100%}
+}
+@media(max-width:640px){
+ .intro-band{padding-top:16px}
+ .intro-grid{gap:16px}
+ .hero-side{gap:10px}
+ .hero-side .hero-art img{aspect-ratio:16/9;object-fit:contain}
+}
 </style>
 </head>
 <body id="home">
