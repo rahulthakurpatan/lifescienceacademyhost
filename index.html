@@ -188,6 +188,22 @@ body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{backgroun
  .hero-side{gap:10px}
  .hero-side .hero-art img{aspect-ratio:16/9;object-fit:contain}
 }
+
+/* Mobile unit cards: stack artwork first, then the complete readable description. */
+@media(max-width:640px){
+  .unit-showcase-grid{grid-template-columns:minmax(0,1fr)!important;gap:16px}
+  .unit-showcase{display:flex!important;flex-direction:column!important;min-width:0}
+  .unit-art{width:100%;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;align-self:auto}
+  .unit-art img{display:block;width:100%;height:100%!important;min-height:0!important;aspect-ratio:16/9;object-fit:cover}
+  .unit-body{display:flex;flex-direction:column;padding:16px!important;min-width:0}
+  .unit-meta{font-size:11px;flex-wrap:nowrap}
+  .unit-body h3{font-size:19px;line-height:1.3;margin:10px 0 8px}
+  .unit-description{font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+  .unit-topics{font-size:12px;line-height:1.6;padding:11px 12px;margin:13px 0 15px;overflow-wrap:anywhere}
+  .unit-topics strong{font-size:10px}
+  .unit-action{min-height:44px;font-size:13px;padding:10px 12px}
+}
+
 </style>
 </head>
 <body id="home">
