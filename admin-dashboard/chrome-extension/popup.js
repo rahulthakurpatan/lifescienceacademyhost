@@ -45,9 +45,9 @@ async function verifyService(name) {
           const app = /console.firebase.google.com/.test(url) && (/project overview|project settings|remote config|build/.test(text));
           return { loggedIn: !login && app, reason: login ? "Google sign-in detected" : app ? "Firebase console content detected" : "project console not confidently identified" };
         }
-        const login = /\/signin/.test(url) || /enter your email|payu password|login using otp/.test(text);
-        const app = /onboarding.payu.in/.test(url) && (/business summary|payment buttons|payment tools|transactions/.test(text));
-        return { loggedIn: !login && app, reason: login ? "PayU sign-in page detected" : app ? "merchant dashboard content detected" : "merchant dashboard not confidently identified" };
+        const login = /login|signin|sign-in/.test(url) || /enter your email|payu password|login using otp|sign in to payu/.test(text.slice(0, 1800));
+        const app = /payu\.in/.test(url) && (/button details|button id|update button|payment buttons|business summary|payment tools/.test(text));
+        return { loggedIn: !login && app, reason: login ? "PayU sign-in page detected" : app ? "PayU button/dashboard content detected" : "PayU merchant page not confidently identified" };
       },
       args: [name]
     });
