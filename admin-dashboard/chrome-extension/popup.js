@@ -1,7 +1,7 @@
 const TARGETS = {
   cloudflare: { url: "https://dash.cloudflare.com/", match: "https://dash.cloudflare.com/*" },
   firebase: { url: "https://console.firebase.google.com/project/gen-lang-client-0931013854/overview", match: "https://console.firebase.google.com/*" },
-  payu: { url: "https://onboarding.payu.in/app/account/signin", match: "https://onboarding.payu.in/*" }
+  payu: { url: "https://payu.in/business/buttons/113912660", match: "https://payu.in/*" }
 };
 
 const $ = (id) => document.getElementById(id);
