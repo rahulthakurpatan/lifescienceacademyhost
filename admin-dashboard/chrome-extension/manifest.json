@@ -11,7 +11,8 @@
   "host_permissions": [
     "https://dash.cloudflare.com/*",
     "https://console.firebase.google.com/*",
-    "https://onboarding.payu.in/*"
+    "https://onboarding.payu.in/*",
+    "https://payu.in/*"
   ],
   "action": {
     "default_title": "LSA Admin Dashboard",
