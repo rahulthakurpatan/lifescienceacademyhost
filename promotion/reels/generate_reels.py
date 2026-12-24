@@ -51,7 +51,7 @@ def render_card(item, path, index):
     d.rounded_rectangle((90,1510,990,1735), radius=30, fill="#174B3B")
     d.text((135,1560),"LEARN • PRACTICE • REVISE",font=font(36,True),fill="white")
     d.text((135,1635),"Explore free learning resources",font=font(30),fill="#D5EBDD")
-    d.text((135,1685),"lifescienceacademy.github.io",font=font(25),fill="#D5EBDD")
+    d.text((135,1685),"rahulthakurpatan.github.io/lifescienceacademy",font=font(25),fill="#D5EBDD")
     d.text((100,1790),"Educational draft • Verify before publishing",font=font(23),fill="#53685E")
     im.save(path, quality=95)
 
