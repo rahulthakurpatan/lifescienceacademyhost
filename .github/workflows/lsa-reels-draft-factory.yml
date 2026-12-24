@@ -1,0 +1,50 @@
+name: LSA Reels — Draft Factory
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily at 08:00 India Standard Time (02:30 UTC)
+    - cron: "30 2 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lsa-reels-draft-factory
+  cancel-in-progress: false
+
+jobs:
+  create-drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg and Hindi fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: promotion/reels/requirements.txt
+
+      - name: Install free dependencies
+        run: pip install -r promotion/reels/requirements.txt
+
+      - name: Generate three draft reels
+        env:
+          OUTPUT_DIR: output
+        run: python promotion/reels/generate_reels.py
+
+      - name: Upload approval package
+        uses: actions/upload-artifact@v4
+        with:
+          name: lsa-reels-drafts
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
