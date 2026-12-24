@@ -1,7 +1,7 @@
 const TARGETS = {
-  cloudflare: { url: "https://dash.cloudflare.com/", match: "dash.cloudflare.com" },
-  firebase: { url: "https://console.firebase.google.com/project/gen-lang-client-0931013854/overview", match: "console.firebase.google.com" },
-  payu: { url: "https://onboarding.payu.in/app/account/signin", match: "onboarding.payu.in" }
+  cloudflare: { url: "https://dash.cloudflare.com/", match: "https://dash.cloudflare.com/*" },
+  firebase: { url: "https://console.firebase.google.com/project/gen-lang-client-0931013854/overview", match: "https://console.firebase.google.com/*" },
+  payu: { url: "https://onboarding.payu.in/app/account/signin", match: "https://onboarding.payu.in/*" }
 };
 
 const $ = (id) => document.getElementById(id);
@@ -16,7 +16,7 @@ async function openService(name) {
 }
 
 async function findServiceTab(name) {
-  const tabs = await chrome.tabs.query({ url: TARGETS[name].match + "/*" });
+  const tabs = await chrome.tabs.query({ url: TARGETS[name].match });
   return tabs.find(t => t.active) || tabs[0] || null;
 }
 
