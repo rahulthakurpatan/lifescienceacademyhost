@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Life Science Academy — Admin Dashboard",
   "description": "Chrome-only login verification console for Cloudflare, Firebase and PayU. No credentials or API secrets are stored.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "permissions": [
     "tabs",
     "scripting",
