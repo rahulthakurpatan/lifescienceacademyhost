@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LSA Admin Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#071629;--panel:#10243d;--line:#28415f;--text:#eef6ff;--muted:#a9bdd3;--cyan:#55d8e5;--lime:#c4ef63;--warn:#f4c56a}
+*{box-sizing:border-box}body{margin:0;width:390px;min-height:560px;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,sans-serif}
+header{padding:18px 18px 14px;background:#0c2340;border-bottom:1px solid var(--line)}
+.brand{font-size:17px;font-weight:800;letter-spacing:-.3px}.sub{color:var(--muted);font-size:11px;margin-top:3px}
+main{padding:15px;display:grid;gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.name{font-weight:750}.status{font-size:11px;color:var(--warn);font-weight:700}
+.status.ok{color:var(--lime)}.status.bad{color:#ff9d9d}
+button{border:1px solid #3c5a7d;background:#183553;color:var(--text);border-radius:8px;padding:8px 11px;font:600 12px system-ui;cursor:pointer}
+button.primary{background:#bfe95d;color:#14233a;border-color:#bfe95d;width:100%;padding:10px}
+button:disabled{opacity:.45;cursor:not-allowed}.hint{font-size:11px;color:var(--muted);margin:7px 0 0}
+label{display:block;color:var(--muted);font-size:11px;margin:9px 0 4px}input{width:100%;border:1px solid #3c5a7d;border-radius:8px;padding:9px;background:#081a2d;color:var(--text);font:13px system-ui}
+.lock{border:1px solid #755b2a;background:#342b1b;color:#f7d99b;border-radius:10px;padding:11px;font-size:11px}
+#log{white-space:pre-wrap;font:11px/1.5 ui-monospace,monospace;color:#b9cde1;max-height:82px;overflow:auto}
+footer{padding:0 15px 15px;color:#8198b2;font-size:10px}
+</style>
+</head>
+<body>
+<header><div class="brand">Life Science Academy</div><div class="sub">Combined Price & Intro Video Dashboard · Chrome mode</div></header>
+<main>
+  <section class="card">
+    <div class="row"><span class="name">Cloudflare</span><span id="cf-status" class="status">NOT CHECKED</span></div>
+    <div class="hint">Account session · Workers & R2 access</div>
+    <div class="row" style="margin-top:9px"><button data-open="cloudflare">Open Cloudflare</button><button data-check="cloudflare">Verify login</button></div>
+  </section>
+  <section class="card">
+    <div class="row"><span class="name">Firebase</span><span id="fb-status" class="status">NOT CHECKED</span></div>
+    <div class="hint">Project: gen-lang-client-0931013854 · Remote Config</div>
+    <div class="row" style="margin-top:9px"><button data-open="firebase">Open Firebase</button><button data-check="firebase">Verify login</button></div>
+  </section>
+  <section class="card">
+    <div class="row"><span class="name">PayU</span><span id="payu-status" class="status">NOT CHECKED</span></div>
+    <div class="hint">Merchant dashboard · Payment Button ID: 113912660</div>
+    <div class="row" style="margin-top:9px"><button data-open="payu">Open PayU</button><button data-check="payu">Verify login</button></div>
+  </section>
+  <section class="card">
+    <div class="name">Planned update values</div>
+    <label for="price">New price (INR)</label><input id="price" type="number" min="1" step="1" placeholder="e.g. 299">
+    <label for="video">New intro video file</label><input id="video" type="file" accept="video/mp4,video/*">
+    <p class="hint">Price target: PayU Button 113912660 + Firebase india_target_price. Video target: Cloudflare R2 + Firebase intro_video_url.</p>
+  </section>
+  <div class="lock"><b>Write actions locked in this first build.</b><br>Login checks are being wired first. Price/video changes will remain disabled until the live account screens and exact edit controls are confirmed. This prevents accidental changes to the wrong PayU button or Firebase setting.</div>
+  <button class="primary" id="check-all">Verify all three logins</button>
+  <section class="card"><div class="name" style="margin-bottom:6px">Verification log</div><div id="log">Ready. Open each service and sign in manually in Chrome.</div></section>
+</main>
+<footer>No passwords, cookies, API keys, or merchant secrets are collected or stored by this extension.</footer>
+<script src="popup.js"></script>
+</body></html>
