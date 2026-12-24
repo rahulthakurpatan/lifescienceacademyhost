@@ -2,7 +2,7 @@
 
 This folder contains the first Chrome-extension build of the admin dashboard.
 
-## Current build: 0.1.0
+## Current build: 0.1.1\n\nPayU editor target: https://payu.in/business/buttons/113912660 (Button ID 113912660). Official PayU documentation says existing button details including fixed amount can be edited; clicking Update Button generates a new button code. Confirm the replacement code/link is reflected wherever the button is embedded before treating the change as complete.\n
 
 - Opens Cloudflare, Firebase Console, and PayU merchant dashboard in Chrome.
 - Checks whether each service appears to have an authenticated dashboard session.
