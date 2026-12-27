@@ -5,442 +5,565 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://lifescienceacademy.org.in/">
-<meta name="theme-color" content="#06162F">
+<meta name="theme-color" content="#082445">
 <meta name="description" content="Explore Life Science Academy for CSIR NET Life Sciences and State SET preparation. Study notes, scientific diagrams, practice questions and free Unit 1 access.">
-<title>Life Science Academy | Android App</title>
+<title>Life Science Academy | CSIR NET &amp; State SET Android App</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Life Science Academy">
+<meta property="og:title" content="Life Science Academy | CSIR NET &amp; State SET Android App">
+<meta property="og:description" content="Structured study notes, animated unit previews, Part B &amp; C practice, and free Unit 1 access for CSIR NET Life Sciences and State SETs.">
+<meta property="og:url" content="https://lifescienceacademy.org.in/">
+<meta property="og:image" content="https://lifescienceacademy.org.in/assets/hero-banner.webp">
 <link rel="icon" type="image/webp" href="assets/life-science-academy-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/common.css">
-<style>
-:root{color-scheme:light;--navy:#06162f;--blue:#103b70;--cyan:#00b8c8;--lime:#b5e845;--ice:#f2f6fc;--ink:#10233e;--muted:#52647a;--line:#d9e3ef;--pad:clamp(16px,4vw,76px)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;background:var(--ice);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}img{max-width:100%;display:block}a{color:#14558a;text-underline-offset:4px}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #008caa;outline-offset:3px} .wrap{width:100%;padding-inline:var(--pad)} .skip{position:absolute;left:12px;top:-100px;background:var(--lime);color:var(--navy);padding:12px;z-index:100}.skip:focus{top:8px}
-header{background:var(--navy);color:white;border-top:4px solid var(--cyan)}.brand-row{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:clamp(14px,2vw,25px)}.brand{display:flex;align-items:center;min-width:0;gap:clamp(12px,2vw,20px);color:white;text-decoration:none}.brand img{width:clamp(54px,6vw,82px);height:auto;border-radius:17px;flex:none}.brand-text{min-width:0}.brand-name{display:block;font-size:clamp(21px,3.1vw,42px);line-height:1.13;font-weight:830;letter-spacing:-.035em}.brand-sub{display:block;font-size:clamp(11px,1.4vw,16px);font-weight:650;color:var(--lime);margin-top:6px;line-height:1.4}.brand-tag{font-size:13px;color:#b8d9eb;text-align:right;letter-spacing:.07em;white-space:nowrap}.statusline{background:#0c2548;border-top:1px solid #ffffff17;padding:7px var(--pad);font-size:12px;color:#d8e8f5;display:flex;align-items:center;gap:9px}.status-dot{width:8px;height:8px;border-radius:50%;background:var(--lime);flex:none}
-.nav-band{position:sticky;top:0;z-index:20;background:var(--blue);box-shadow:0 3px 14px #06162f26;border-bottom:1px solid #00b8c866}.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px}.nav-links{display:flex;align-items:center;gap:clamp(10px,2vw,33px);flex-wrap:wrap}.nav-links a{display:flex;align-items:center;min-height:48px;color:#f1f7ff;text-decoration:none;font-weight:680;font-size:14px;white-space:nowrap}.nav-links a:hover,.nav-links a:focus-visible{color:var(--lime)}.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:42px;background:var(--lime);color:var(--navy);border-radius:8px;padding:8px 17px;font-size:13px;font-weight:800;white-space:nowrap;text-decoration:none}.menu-toggle{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:8px;min-height:44px;min-width:44px;padding:8px 14px;font-size:14px;font-weight:700}.menu-toggle svg{width:19px;height:19px;vertical-align:middle;margin-right:5px}
-.carousel{background:var(--navy);color:white}.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scroll-behavior:auto}.slides::-webkit-scrollbar{display:none}.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;margin:0}.slide img{width:100%;height:auto;aspect-ratio:1439/810;object-fit:contain}.carousel-controls[hidden]{display:none}.carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px var(--pad);background:#0b2649;border-bottom:1px solid #00b8c850}.control-group,.dots{display:flex;align-items:center;gap:5px}.carousel-controls button{min-height:44px;min-width:44px;display:grid;place-items:center;background:transparent;color:#e6f5ff;border:1px solid #ffffff40;border-radius:9px;cursor:pointer;font-size:18px}.carousel-controls button:hover{background:#ffffff16}.carousel-controls .dot{border:0;min-width:34px;min-height:44px}.dot:after{content:"";display:block;width:9px;height:9px;border-radius:50%;background:#91abc4}.dot[aria-current="true"]:after{background:var(--lime);width:20px;border-radius:10px}.carousel-controls .pause{font-size:12px;font-weight:700;padding:0 10px}.slide-label{font-size:13px;color:#d2e4f8;text-align:right;line-height:1.35}.carousel button:focus-visible,.nav-band a:focus-visible,.nav-band button:focus-visible{outline-color:var(--lime);outline-offset:1px}
-.intro-band{background:radial-gradient(ellipse at 85% 12%,#103b70 0,transparent 60%),var(--navy);color:#fff;padding-block:clamp(32px,5vw,78px);border-bottom:1px solid #00b8c833}.intro-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.7fr);align-items:center;gap:clamp(22px,5vw,90px)}.eyebrow,.kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:#00788b;margin:0 0 10px}.intro-band .eyebrow,.dark-band .kicker{color:#63e4ea}h1,h2,h3,p{overflow-wrap:anywhere}h1{margin:0;font-size:clamp(34px,5vw,68px);line-height:1.08;letter-spacing:-.045em}h1 span{display:block;color:var(--lime);font-size:.69em;margin-top:7px}.intro{margin:18px 0 0;color:#d4e3f2;max-width:820px;font-size:clamp(15px,1.5vw,19px)}.hero-actions{min-width:0}.download{width:100%;border:1px solid #b5e845;background:var(--lime);color:var(--navy);font-weight:800;border-radius:11px;padding:15px 17px;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;cursor:pointer;text-decoration:none}.download svg{width:22px;height:22px;flex:none}.secondary-action{display:block;margin-top:10px;padding:11px 16px;text-align:center;border:1px solid #70d4dd;color:white;text-decoration:none;border-radius:10px;font-weight:700}.small-note{font-size:12px;color:#c5d9eb;margin:12px 0 0}.roadmap{background:var(--blue);color:white;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:25px;gap:12px}.roadmap>div{text-align:center;border-right:1px solid #ffffff2b;padding:8px 4px;min-width:0}.roadmap>div:last-child{border:0}.roadmap strong{display:block;color:var(--lime);font-size:clamp(25px,3vw,43px);line-height:1.15;font-weight:850;letter-spacing:-.035em}.roadmap span{display:block;font-size:13px;color:#e2eefb;margin-top:6px}
-section{scroll-margin-top:12px}.band{padding-block:clamp(32px,5vw,82px)}.light-band{background:var(--ice)}.white-band{background:#fff}.dark-band{background:var(--navy);color:#fff}.heading{max-width:880px;margin-bottom:26px}h2{font-size:clamp(26px,3.2vw,44px);line-height:1.16;margin:0 0 12px;letter-spacing:-.035em}.heading p,.visual-copy p:not(.kicker){color:var(--muted);margin:0}.dark-band .visual-copy p:not(.kicker){color:#d3e4f5}.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,25px)}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.4vw,33px);min-width:0}.card h3{font-size:18px;line-height:1.3;margin:12px 0 8px}.card p{font-size:15px;color:var(--muted);margin:0}.ico{display:grid;place-items:center;width:43px;height:43px;border-radius:10px;background:#e0f6f9;color:#086378;font-size:22px;font-weight:800}.visual-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,72px);align-items:center}.visual-grid.reverse .visual-copy{order:2}.visual-copy{min-width:0}.visual-copy h2{max-width:650px}.visual-copy p{font-size:clamp(15px,1.4vw,18px);line-height:1.65}.visual-grid figure{margin:0;min-width:0}.banner-link{display:block;border:1px solid #d6e4f0;border-radius:14px;overflow:hidden}.dark-band .banner-link{border-color:#00b8c866}.banner-link img{width:100%;height:auto;aspect-ratio:1439/810}.visual-grid figcaption{font-size:12px;color:var(--muted);margin-top:8px}.dark-band figcaption{color:#bdcfe2}.inline-link{display:inline-block;margin-top:16px;font-weight:700;color:#0b6580}.dark-band .inline-link{color:#8ee6ee}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.release h3,.steps h3{margin:0 0 18px;font-size:22px}.release dl{margin:0}.release dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:11px 0;font-size:14px}.release dt{color:var(--muted)}.release dd{font-weight:650;margin:0;text-align:right;overflow-wrap:anywhere}.release .hint{background:var(--ice);border-radius:10px;padding:12px;font-size:12px;margin-top:12px}.steps ol{padding-left:22px;margin:0}.steps li{padding:0 0 12px 4px;font-size:15px;color:var(--muted)}.steps li strong{color:var(--ink)}.steps .warn{font-size:12px;padding-top:11px;border-top:1px solid var(--line)}details{background:white;border:1px solid var(--line);border-radius:11px;padding:0 18px;margin:10px 0}summary{cursor:pointer;font-weight:700;min-height:48px;padding:13px 0;line-height:1.5}details p{font-size:15px;color:var(--muted);margin:0 0 16px}.notice{border:1px solid #b7cce1;background:#e9f1fa;border-radius:12px;padding:18px;color:#344b68;font-size:14px;margin-top:24px}.notice strong{display:block;margin-bottom:3px}footer{background:var(--navy);color:#b9d1e5;border-top:3px solid var(--cyan);padding-block:26px;font-size:13px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-row strong{color:white}.footer-links{display:flex;flex-wrap:wrap;gap:15px 24px}.footer-links a{color:#87e7ef;display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:900px){.brand-tag{display:none}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.intro-grid{grid-template-columns:1fr;gap:24px}.hero-actions{max-width:520px}.visual-grid{grid-template-columns:1fr;gap:21px}.visual-grid.reverse .visual-copy{order:0}.nav-links{gap:14px}.nav-links a{font-size:13px}}
-@media(max-width:640px){html{scroll-padding-top:66px}.brand img{width:55px;border-radius:12px}.brand-name{font-size:clamp(20px,5vw,28px)}.brand-sub{font-size:11px}.statusline{font-size:11px}.nav-inner{min-height:58px;flex-wrap:wrap;padding-block:6px}.menu-toggle{display:inline-block}.nav-links{order:3;flex:1 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid #ffffff26;margin-top:3px}.nav-links a{min-height:44px;padding:6px 4px;font-size:14px;white-space:normal}.nav-inner.is-enhanced .nav-links:not(.open){display:none}.nav-cta{min-height:44px}.carousel-controls{flex-wrap:wrap;justify-content:center;gap:4px 10px;padding:6px 8px}.control-group{gap:3px}.carousel-controls .dot{min-width:32px}.carousel-controls .pause{padding:0 9px}.slide-label{flex:1 0 100%;text-align:center;font-size:12px;padding-bottom:2px}.intro-band{padding-block:29px}.intro-grid{gap:21px}.hero-actions{max-width:none}.roadmap{grid-template-columns:repeat(2,minmax(0,1fr));padding-block:16px;gap:10px 0}.roadmap>div:nth-child(2){border:0}.roadmap span{font-size:12px}.features,.split{grid-template-columns:1fr}.card{padding:18px}.band{padding-block:32px}.heading{margin-bottom:20px}.visual-copy p{font-size:15px}.banner-link{border-radius:10px}.footer-row{gap:10px}.footer-links{gap:3px 15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-.release-download{margin-top:14px}.apk-hash{overflow-wrap:anywhere;word-break:break-all;font-size:11px}.download:hover{filter:brightness(1.06)}
-
-/* Mobile-first December redesign */
-:root{--navy:#082445;--blue:#103b70;--cyan:#008d9e;--lime:#a8e332;--ice:#f4f7fa;--ink:#102746;--muted:#4b6076;--line:#dbe5ed;--pad:clamp(16px,5vw,64px)}
-body{background:#fff} .wrap{max-width:1320px;margin-inline:auto}header{background:white;color:var(--ink);border-top:4px solid #158044}.brand{color:var(--navy)}.brand-sub{color:#147542}.brand-tag{color:#52647a}.statusline{background:#edf6ef;color:#205e39;border-top:1px solid #dbe9de;justify-content:center}.status-dot{background:#19834b}
-.nav-band{background:var(--navy);border:0}.nav-inner{max-width:1320px}.nav-cta,.download{background:var(--lime);border-color:var(--lime);color:#102746}.nav-cta:hover,.download:hover{filter:brightness(.96)}.nav-links a{font-size:14px}
-.intro-band{background:#f1f7f5;color:var(--ink);border:0;max-width:none;padding-block:clamp(32px,6vw,80px)}.intro-grid{max-width:1192px;margin:auto;grid-template-columns:1fr;gap:24px}.intro-band .eyebrow{color:#147542}h1{font-size:clamp(36px,5.2vw,70px);color:var(--navy)}h1 span{color:#197540}.intro{color:#42576e;font-size:clamp(16px,1.5vw,19px)}.hero-actions{max-width:100%}.secondary-action{border:1px solid #94aabd;color:var(--navy);background:white}.small-note{color:#4b6076}.hero-art{margin:0;min-width:0}.hero-art img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}.hero-art figcaption{font-size:12px;color:var(--muted);margin-top:8px}
-.roadmap{max-width:none;background:var(--navy);grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding-block:17px}.roadmap>div{border-right:1px solid #ffffff24}.roadmap>div:nth-child(2){border:0}.roadmap strong{color:#b8eb50}.roadmap span{color:#e5edf5}
-.band{padding-block:clamp(30px,5vw,72px)}.section-shell{border-bottom:1px solid #e2eaf0}.section-shell.alt{background:#f3f7fa}.section-shell .wrap{margin:auto}.visual-grid,.visual-grid.reverse{grid-template-columns:1fr;gap:20px;align-items:center}.visual-grid.reverse .visual-copy{order:0}.visual-copy h2{color:var(--navy);font-size:clamp(28px,4vw,46px)}.kicker{color:#147542}.visual-copy p:not(.kicker){color:var(--muted)}.visual-copy .mini-list{padding-left:20px;color:#42576e;font-size:15px;margin:14px 0 0}.mini-list li{padding:3px 0}.banner-link{background:#fff;border:1px solid #dce5eb;border-radius:16px;box-shadow:0 8px 30px #10274609;overflow:hidden}.banner-link img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}.visual-grid figcaption{font-size:12px;color:#52647a}.inline-link{color:#176a42}
-.features{grid-template-columns:1fr}.card{border-radius:14px;box-shadow:0 3px 15px #10274605}.ico{background:#e7f4eb;color:#187542}.price-panel{margin-top:18px;padding:16px;background:#edf6ed;border:1px solid #d2e7d4;border-radius:14px}.price-panel strong{display:block;font-size:clamp(30px,4vw,44px);color:#146c37;line-height:1.2}.price-panel span{color:#264c38;font-size:14px;font-weight:650}.preview-label{font-size:12px!important;color:#52647a!important}
-.footer-row{max-width:1192px;margin:auto}.site-footer{max-width:none}
-@media(min-width:641px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}.roadmap{grid-template-columns:repeat(4,minmax(0,1fr))}.roadmap>div:nth-child(2){border-right:1px solid #ffffff24}}
-@media(min-width:900px){.intro-grid{grid-template-columns:1.05fr .95fr;gap:48px}.hero-art{grid-column:2;grid-row:1 / 3}.hero-actions{grid-column:1;max-width:500px}.visual-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px}.visual-grid.reverse .visual-copy{order:2}.visual-grid figure{max-width:100%;width:100%;justify-self:center}.visual-grid figure[data-banner="study"],.visual-grid figure[data-banner="curriculum"],.visual-grid figure[data-banner="progress"]{max-width:570px}.features{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.hero-art{display:none}.intro-band{padding-block:30px}.brand-row{padding-block:14px}.nav-links a{font-size:14px}.visual-grid figure{margin:0 -4px}.section-shell .wrap{padding-inline:16px}.banner-link{border-radius:12px}.roadmap>div{padding:10px 4px}}
-
-
-/* Mobile landing artwork: responsive full-frame, functional calls to action */
-.mobile-landing-hero,.mobile-landing-hero[hidden]{display:none}
-@media(max-width:640px){
-.mobile-landing-hero:not([hidden]){display:block;background:#fff;margin:0;padding:0;border-bottom:1px solid #dbe5ed}
-.mobile-landing-frame{position:relative;margin:0;width:100%;max-width:540px;margin-inline:auto}
-.mobile-landing-frame img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain}
-.mobile-landing-frame .hero-hit{position:absolute;left:3.1%;width:44.8%;border-radius:10px;display:block;z-index:1;min-height:22px;touch-action:manipulation}
-.mobile-landing-frame .hero-explore{top:54.6%;height:6.5%}
-.mobile-landing-frame .hero-download{top:62.5%;height:5.8%}
-.mobile-landing-frame .hero-hit:focus-visible{outline:3px solid #0068c7;outline-offset:2px}
-.mobile-landing-frame .hero-hit:active{background:#ffffff24}
-}
-
-
-/* Intro content refinement — mobile-first */
-.intro-band{background:linear-gradient(150deg,#fff 0%,#f5faf7 100%);border-bottom:1px solid #dce8e1}
-.intro-copy{min-width:0}.intro-copy .eyebrow{letter-spacing:.12em;margin-bottom:13px}
-.intro-copy h1{font-size:clamp(38px,5.4vw,66px);line-height:1.05;letter-spacing:-.045em}
-.intro-exams{font-size:clamp(19px,2.5vw,30px);font-weight:750;letter-spacing:-.025em;color:#167342;margin:12px 0 18px;line-height:1.2}
-.intro-copy .intro{margin:0;font-size:clamp(15px,1.3vw,18px);line-height:1.7;color:#3b5167;max-width:65ch}
-.intro-copy .intro-secondary{margin-top:12px}
-.intro-pillars{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid #dce6e2;border-bottom:1px solid #dce6e2}
-.intro-pillars li{min-width:0;display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14px;color:#183550}.intro-pillars li+li{border-top:1px solid #dce6e2}.intro-pillars span{color:#187443;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.05em}
-.intro-free{display:flex;align-items:flex-start;gap:12px;background:#edf6ef;border:1px solid #d0e6d5;border-radius:12px;padding:14px;color:#185f39}.intro-free svg{flex-shrink:0;margin-top:2px}.intro-free strong{font-size:16px;line-height:1.3}.intro-free p{font-size:14px;line-height:1.55;margin:4px 0 0;color:#395a48}
-@media(min-width:641px){.intro-pillars{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.intro-pillars li{align-items:flex-start;flex-direction:column;padding:12px 0;line-height:1.4}.intro-pillars li+li{border-top:0;border-left:1px solid #dce6e2;padding-left:12px}}
-@media(min-width:900px){.intro-grid{row-gap:26px}.intro-copy{grid-column:1;grid-row:1}.hero-art{align-self:center}.hero-actions{grid-row:2}}
-@media(max-width:640px){.intro-copy h1{font-size:clamp(36px,10vw,50px)}.intro-band{padding-block:28px}.intro-grid{gap:18px}.intro-exams{margin-bottom:16px}}
-
-
-/* Detailed learning feature cards */
-#features{max-width:1320px}#features .heading{max-width:760px}#features .heading p:not(.kicker){font-size:16px;line-height:1.7}
-.feature-detail-grid{gap:16px}.feature-detail{padding:20px;display:flex;flex-direction:column;border:1px solid #dbe5e3;border-radius:16px;background:#fff;box-shadow:0 3px 14px #08244505}
-.feature-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.feature-detail .ico{width:46px;height:46px;border-radius:12px;background:#e9f5ed;color:#176b42}.feature-num{font-size:13px;letter-spacing:.06em;color:#63798a;font-weight:650;font-variant-numeric:tabular-nums}
-.feature-detail h3{font-size:20px;line-height:1.3;color:#082445;margin:14px 0 10px}.feature-detail p{font-size:15px;line-height:1.65;color:#43586c}.feature-detail ul{list-style:none;padding:14px 0 0;margin:18px 0 0;border-top:1px solid #e0e8e5;display:grid;gap:10px}.feature-detail li{position:relative;padding-left:19px;font-size:13px;line-height:1.5;color:#34564a}.feature-detail li::before{content:"";position:absolute;left:2px;top:.46em;width:8px;height:5px;border-left:2px solid #187443;border-bottom:2px solid #187443;transform:rotate(-45deg)}
-.features-foot{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 0;border-top:1px solid #d9e5e0}.features-foot>div{flex:1 1 520px}.features-foot strong{color:#082445;font-size:16px}.features-foot p{margin:4px 0 0;color:#4b6076;font-size:13px;line-height:1.65}.features-foot .inline-link{margin:0;font-size:14px;display:inline-flex;align-items:center;min-height:44px;gap:6px}
-@media(min-width:900px){.feature-detail-grid{gap:20px}.feature-detail{padding:24px}.feature-detail ul{margin-top:auto;padding-top:14px}.feature-detail p{padding-bottom:18px}}
-@media(max-width:640px){.feature-detail{padding:18px}.feature-detail h3{font-size:19px}#features .heading p:not(.kicker){font-size:15px}}
-
-
-/* Desktop curriculum banner: keep the full 16:9 illustration readable without cropping. */
-@media(min-width:900px){#curriculum .visual-grid{grid-template-columns:minmax(0,1fr);gap:24px}#curriculum .visual-copy{max-width:900px}#curriculum .visual-grid figure[data-banner="curriculum"]{width:100%;max-width:none;justify-self:stretch}#curriculum .banner-link img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}}
-
-/* Responsive hero balance and direct student support. */
-.hero-side{min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:16px}
-.hero-side > .hero-art,.hero-side > .hero-support{grid-column:auto;grid-row:auto;min-width:0;width:100%;max-width:none}
-.hero-side > .hero-art{align-self:stretch;order:0}
-.hero-side > .hero-support{order:1}
-.hero-side .hero-art picture{display:block}
-.hero-support{display:flex;align-items:flex-start;gap:14px;background:#fff;border:1px solid #cfe3d6;border-radius:16px;padding:clamp(15px,2vw,22px);box-shadow:0 6px 24px #143e2510}
-.hero-support-icon{display:grid;place-items:center;width:46px;height:46px;flex:0 0 46px;border-radius:13px;background:#e6f6ec;color:#147542}
-.hero-support-copy{min-width:0;flex:1}
-.hero-support-copy strong{display:block;font-size:18px;line-height:1.35;color:var(--navy)}
-.hero-support-copy p{font-size:14px;line-height:1.55;color:#42576e;margin:5px 0 12px}
-.hero-wa{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;min-height:44px;padding:9px 13px;background:#176b3e;color:white;border-radius:9px;font-weight:700;text-decoration:none;font-size:14px}
-.hero-wa span{white-space:nowrap;font-variant-numeric:tabular-nums}
-.hero-wa:hover{background:#11552e}
-@media(min-width:900px){
-.intro-band{padding-block:clamp(36px,4vw,62px)}
-.intro-grid{max-width:1360px;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);column-gap:clamp(28px,3.4vw,56px);row-gap:18px;align-items:start}
-.intro-copy h1{font-size:clamp(40px,4.1vw,62px)}
-.intro-exams{margin:10px 0 14px}
-.intro-copy .intro{font-size:clamp(15px,1.15vw,17px);line-height:1.6}
-.intro-copy .intro-secondary{margin-top:10px}
-.intro-pillars{margin:16px 0}
-.hero-actions{max-width:none}
-.hero-side{grid-column:2;grid-row:1 / 3;align-self:start;justify-self:stretch;gap:16px;margin-top:7px}
-.hero-side .hero-art{grid-column:auto;grid-row:auto;align-self:stretch;width:100%;margin:0}
-.hero-side .hero-art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f5faf5}
-}
-@media(max-width:899px){.intro-copy{order:0}.hero-actions{order:1}.hero-side{order:2}}
-@media(max-width:640px){.hero-side{gap:0}.hero-support{padding:15px;gap:10px}.hero-support-icon{width:38px;height:38px;flex-basis:38px}.hero-support-copy strong{font-size:16px}.hero-wa{justify-content:flex-start}}
-
-/* Premium section: balanced desktop columns, native banner proportions. */
-@media(min-width:900px){
-#benefits .wrap{max-width:1488px}
-#benefits .visual-grid{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);column-gap:clamp(24px,3vw,46px);align-items:start}
-#benefits .visual-copy{align-self:start}
-#benefits .visual-copy h2{font-size:clamp(32px,3.3vw,46px)}
-#benefits .visual-grid figure[data-banner="benefits"]{align-self:start;justify-self:stretch;width:100%;max-width:none;margin:clamp(26px,2.7vw,38px) 0 0}
-#benefits .banner-link img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}
-#benefits .price-panel{margin-top:18px}
-}
-
-/* Homepage 14-unit animated curriculum showcase */
-.unit-showcase-section{background:#f3f7f5;border-top:1px solid #dce8e1;border-bottom:1px solid #dce8e1}
-.unit-section-heading{max-width:900px;margin:0 auto 30px;text-align:center}
-.unit-section-heading h2{color:#082445;font-size:clamp(30px,4vw,48px);letter-spacing:-.04em}
-.unit-section-heading>p:not(.kicker){color:#4b6076;font-size:clamp(15px,1.4vw,18px);line-height:1.7;margin:0 auto;max-width:760px}
-.unit-proof{display:flex;justify-content:center;gap:12px 28px;flex-wrap:wrap;margin-top:22px}
-.unit-proof span{font-size:13px;color:#4b6076}.unit-proof strong{font-size:18px;color:#176b42;margin-right:5px}
-.unit-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.unit-showcase{min-width:0;overflow:hidden;background:#fff;border:1px solid #dbe5e3;border-radius:17px;box-shadow:0 5px 20px #08244508;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
-.unit-showcase:hover{transform:translateY(-3px);box-shadow:0 12px 28px #08244512}
-.unit-showcase.unit-free{border:2px solid #8acb9b;box-shadow:0 8px 26px #176b4214}
-.unit-art{background:#e8eff2;overflow:hidden;aspect-ratio:16/9}
-.unit-art img{width:100%;height:100%;object-fit:cover;display:block}
-.unit-body{padding:18px 19px 19px;display:flex;flex-direction:column;flex:1}
-.unit-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;letter-spacing:.09em;font-weight:800;color:#61758a}
-.unit-free-pill{background:#e8f5eb;color:#176b42;border-radius:99px;padding:5px 9px;letter-spacing:.04em}
-.unit-type{color:#738597}
-.unit-body h3{font-size:21px;line-height:1.28;color:#082445;margin:12px 0 8px;letter-spacing:-.02em}
-.unit-description{font-size:14px;line-height:1.65;color:#42576d;margin:0}
-.unit-topics{font-size:12px;line-height:1.65;color:#345b48;background:#f2f7f3;border-radius:10px;padding:11px 12px;margin:15px 0 16px}
-.unit-topics strong{display:inline-block;color:#176b42;margin-bottom:3px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-.unit-action{margin-top:auto;min-height:45px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border:1px solid #cbded0;border-radius:9px;color:#176b42;text-decoration:none;font-size:13px;font-weight:800;background:#fff}
-.unit-action:hover{background:#edf6ef;border-color:#8fc6a0}
-.unit-bottom-cta{margin-top:28px;padding:22px 24px;background:#082445;border-radius:16px;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.unit-bottom-cta strong{font-size:19px}.unit-bottom-cta p{margin:5px 0 0;color:#d2e1ef;font-size:13px;line-height:1.55}
-.unit-bottom-cta>a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 17px;background:#a8e332;border-radius:9px;color:#102746;text-decoration:none;font-size:13px;font-weight:850;white-space:nowrap}
-.unit-disclaimer{font-size:11px;line-height:1.6;color:#64788a;margin:14px 0 0}
-@media(min-width:900px){.unit-showcase-section .wrap{max-width:1320px}.unit-body{padding:20px}.unit-description{font-size:14px}}
-@media(max-width:899px){.unit-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
-@media(max-width:640px){.unit-showcase-section .wrap{padding-inline:14px}.unit-section-heading{text-align:left;margin-bottom:22px}.unit-section-heading h2{font-size:30px}.unit-section-heading>p:not(.kicker){font-size:14px}.unit-proof{justify-content:flex-start;gap:8px 16px}.unit-proof span{font-size:12px}.unit-proof strong{font-size:16px}.unit-showcase-grid{grid-template-columns:1fr;gap:14px}.unit-showcase{display:grid;grid-template-columns:38% minmax(0,1fr);border-radius:14px}.unit-art{height:100%;min-height:100%;aspect-ratio:auto;align-self:stretch}.unit-art img{height:100%;min-height:100%;object-fit:cover}.unit-body{padding:12px;min-width:0}.unit-meta{font-size:9px;letter-spacing:.06em;flex-wrap:wrap}.unit-free-pill{padding:3px 6px}.unit-body h3{font-size:16px;margin:8px 0 6px}.unit-description{font-size:12px;line-height:1.48}.unit-topics{font-size:10px;line-height:1.45;padding:8px;margin:9px 0}.unit-topics strong{font-size:9px}.unit-action{min-height:38px;padding:7px 9px;font-size:11px}.unit-bottom-cta{display:block;padding:18px;margin-top:20px}.unit-bottom-cta strong{font-size:17px}.unit-bottom-cta>a{width:100%;margin-top:14px}.unit-disclaimer{font-size:10px}}
-@media(prefers-reduced-motion:reduce){.unit-showcase{transition:none}.unit-showcase:hover{transform:none}}
-
-
-/* December homepage hierarchy: Unit 1 thumbnail leads the hero; all units follow immediately. */
-.hero-unit-link{display:block;border-radius:18px;overflow:hidden;border:1px solid #d5e3da;background:#eaf2ed;box-shadow:0 12px 34px #08244512}
-.hero-unit-link img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:0;border-radius:0}
-.hero-art figcaption{display:flex;flex-wrap:wrap;gap:4px 7px;align-items:center;color:#52677b;font-size:12px;line-height:1.5;margin-top:9px}
-.hero-art figcaption strong{color:#176b42;letter-spacing:.07em}
-#unit-roadmap{scroll-margin-top:70px}
-@media(max-width:640px){
- .hero-art{display:block!important;margin:0}
- .hero-side{display:flex;order:2}
- .hero-art img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
- .hero-art figcaption{font-size:11px}
- .intro-grid{gap:18px}
- .hero-actions{order:1}
- .hero-side{order:2}
-}
-
-
-/* Mobile hero priority: show the Unit 01 thumbnail before any introductory copy. */
-@media(max-width:899px){
- .intro-grid{display:flex;flex-direction:column;align-items:stretch;gap:18px}
- .hero-side{order:-2!important;width:100%;margin:0;gap:12px}
- .hero-side>.hero-art{order:0;width:100%;margin:0}
- .hero-unit-link{display:block;width:100%;overflow:hidden;border-radius:16px;background:#eaf2ed}
- .hero-side .hero-art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center;border-radius:16px;border:1px solid #d5e3da;background:#eaf2ed}
- .hero-side .hero-art figcaption{position:static;display:block;margin:7px 2px 0;font-size:11px;line-height:1.45}
- .intro-copy{order:-1!important;width:100%}
- .hero-side>.hero-support{order:1;width:100%}
- .hero-actions{order:2!important;width:100%}
-}
-@media(max-width:640px){
- .intro-band{padding-top:16px}
- .intro-grid{gap:16px}
- .hero-side{gap:10px}
- .hero-side .hero-art img{aspect-ratio:16/9;object-fit:contain}
-}
-
-/* Mobile unit cards: stack artwork first, then the complete readable description. */
-@media(max-width:640px){
-  .unit-showcase-grid{grid-template-columns:minmax(0,1fr)!important;gap:16px}
-  .unit-showcase{display:flex!important;flex-direction:column!important;min-width:0}
-  .unit-art{width:100%;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;align-self:auto}
-  .unit-art img{display:block;width:100%;height:100%!important;min-height:0!important;aspect-ratio:16/9;object-fit:cover}
-  .unit-body{display:flex;flex-direction:column;padding:16px!important;min-width:0}
-  .unit-meta{font-size:11px;flex-wrap:nowrap}
-  .unit-body h3{font-size:19px;line-height:1.3;margin:10px 0 8px}
-  .unit-description{font-size:14px;line-height:1.65;overflow-wrap:anywhere}
-  .unit-topics{font-size:12px;line-height:1.6;padding:11px 12px;margin:13px 0 15px;overflow-wrap:anywhere}
-  .unit-topics strong{font-size:10px}
-  .unit-action{min-height:44px;font-size:13px;padding:10px 12px}
-}
-
-
-/* Full Unit 01 description beneath the lead mobile/desktop thumbnail. */
-.hero-art .hero-unit-description{display:block;flex:1 0 100%;margin:7px 0 0;color:#42576d;font-size:13px;line-height:1.6}
-@media(max-width:640px){.hero-art .hero-unit-description{font-size:13px;line-height:1.6;margin-top:8px}}
-
-
-/* Responsive Academy introduction video — desktop split, mobile stacked. */
-.video-intro-section{background:#f3f7f5;border-top:1px solid #dce8e1;border-bottom:1px solid #dce8e1}
-.video-intro-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);align-items:center;gap:clamp(22px,4vw,64px)}
-.video-intro-copy{min-width:0;max-width:520px}
-.video-intro-copy h2{color:#082445;font-size:clamp(28px,3.4vw,44px)}
-.video-intro-copy p:not(.kicker){color:#4b6076;font-size:clamp(15px,1.35vw,17px);line-height:1.7;margin:0}
-.video-intro-points{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px}
-.video-intro-points li{position:relative;padding-left:22px;color:#34564a;font-size:14px;line-height:1.55}
-.video-intro-points li:before{content:"";position:absolute;left:2px;top:.48em;width:9px;height:5px;border-left:2px solid #187443;border-bottom:2px solid #187443;transform:rotate(-45deg)}
-.academy-video{min-width:0;margin:0}
-.academy-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#07182a;border:1px solid #d7e3df;border-radius:16px;box-shadow:0 12px 34px #08244514}
-.academy-video figcaption{margin-top:9px;color:#607487;font-size:12px;line-height:1.5}
-@media(max-width:899px){.video-intro-grid{grid-template-columns:1fr;gap:20px}.video-intro-copy{max-width:760px}.academy-video{width:100%}}
-@media(max-width:640px){.video-intro-section .wrap{padding-inline:16px}.video-intro-grid{gap:16px}.video-intro-copy h2{font-size:29px}.video-intro-points{gap:7px;margin-top:14px}.video-intro-points li{font-size:13px}.academy-video video{border-radius:12px}.academy-video figcaption{font-size:11px}}
-
-</style>
+<link rel="stylesheet" href="/assets/css/home.css">
 </head>
 <body id="home">
 <a class="skip" href="#main">Skip to main content</a>
-<div id="site-header" class="shared-fallback"><a href="/">Life Science Academy</a> · <a href="/blog/">Blog</a> · <a href="/#download">Download App</a></div><script src="/assets/js/header.js"></script>
+<div id="site-header" class="shared-fallback"><a href="/">Life Science Academy</a> · <a href="/units/">14 Units</a> · <a href="/blog/">Blog</a> · <a href="/#download">Download App</a></div>
+<script src="/assets/js/header.js"></script>
+
 <main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-eyebrow">Your life science study companion</p>
+        <h1 id="intro-title">Learn. Understand.<br>Master.</h1>
+        <p class="hero-subtitle">CSIR NET &amp; All State SETs</p>
+        <p class="hero-lead">Prepare for Life Sciences and Biotechnology with concept-first notes, scientific diagrams, explained Part B &amp; Part C practice, and offline reading. Start exploring Unit 1 for free without signing in.</p>
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk" aria-describedby="hero-dl-meta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>
+            </svg>
+            Download Android App
+          </a>
+          <a class="btn-secondary" href="#practice-quiz">Try Mini Quiz</a>
+        </div>
+        <div class="hero-meta" id="hero-dl-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            v4.5.1 Signed APK (95.59 MB)
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Unit 1 Free · No Sign-In
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Offline Packaged Chapters
+          </span>
+        </div>
+        <a class="hero-support-link" href="https://wa.me/917999145352" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.6a8.5 8.5 0 1 1 16.8-3.9Z"/></svg>
+          Need help installing? WhatsApp +91 79991 45352
+        </a>
+      </div>
 
-<section class="intro-band wrap" aria-labelledby="intro-title"><div class="intro-grid"><div class="intro-copy">
-<p class="eyebrow">Your life science study companion</p>
-<h1 id="intro-title">Learn. Understand.<br>Master.</h1>
-<p class="intro-exams">CSIR NET &amp; All State SETs</p>
-<p class="intro">Prepare for Life Sciences and Biotechnology with a structured approach that goes beyond memorisation. Build strong scientific foundations, understand complex concepts and develop the analytical skills needed for competitive examinations.</p>
-<p class="intro intro-secondary">Explore detailed study notes, scientific diagrams, explained Part B &amp; Part C questions and focused revision resources — all organised into a clear, topic-wise learning journey. Study at your own pace, even offline with packaged content.</p>
-<ul class="intro-pillars" aria-label="Learning priorities">
-<li><span aria-hidden="true">01</span><strong>Concept clarity</strong></li>
-<li><span aria-hidden="true">02</span><strong>Exam-oriented practice</strong></li>
-<li><span aria-hidden="true">03</span><strong>Independent learning</strong></li>
-</ul>
-<div class="intro-free"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 5c3-1 6 0 9 2 3-2 6-3 9-2v14c-3-1-6 0-9 2-3-2-6-3-9-2z"/></svg><div><strong>Start learning for free.</strong><p>Explore Unit 1 without signing in. Experience the learning material before you decide to subscribe.</p></div></div>
-</div><aside class="hero-side" aria-label="App preview and student support"><figure class="hero-art"><a class="hero-unit-link" href="#unit-roadmap" aria-label="Explore the 14-unit curriculum, starting with Unit 1"><img src="/assets/units/unit_01_molecules.webp" width="960" height="540" alt="Unit 1 — Molecules: the molecular foundations of life, featured as the free starting point of the Life Science Academy curriculum" fetchpriority="high" decoding="async"></a><figcaption><strong>UNIT 01 · MOLECULES</strong><span> — your free starting point in the 14-unit learning roadmap.</span><p class="hero-unit-description">Explore the molecular foundations of life: water, pH and buffers; carbohydrates, proteins, lipids and nucleic acids; enzyme activity, bioenergetics and metabolism. Understand how molecular structures, interactions and energy transformations make biological systems work.</p></figcaption></figure><div class="hero-support"><div class="hero-support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.6a8.5 8.5 0 1 1 16.3-3.9Z"/><path d="M8.5 8.5c-.8.9.1 3 1.7 4.6 1.6 1.6 3.7 2.5 4.6 1.7l.8-1.1-2.3-1.3-.9.9a7 7 0 0 1-2.8-2.8l.9-.9-1.3-2.3-.7 1.2Z"/></svg></div><div class="hero-support-copy"><strong>Need help getting started?</strong><p>Contact WhatsApp Support for app installation, access and membership enquiries.</p><a class="hero-wa" href="https://wa.me/917999145352" target="_blank" rel="noopener noreferrer" aria-label="Contact WhatsApp Support at 7999145352">WhatsApp Support <span>+91 79991 45352</span></a></div></div></aside><div class="hero-actions"><a class="download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk" aria-describedby="download-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Download Android App</a><a class="secondary-action" href="#download">Explore Unit 1 free</a><p id="download-note" class="small-note">Version 4.5.1 · 95.59 MB · Permanently signed production APK. Android may show its own security confirmation.</p></div></div></section>
-<section class="video-intro-section section-shell alt" id="intro-video" aria-labelledby="intro-video-title">
- <div class="wrap band">
-  <div class="video-intro-grid">
-   <div class="video-intro-copy">
-    <p class="kicker">Get to know the Academy</p>
-    <h2 id="intro-video-title">See where your learning journey begins.</h2>
-    <p>Watch the Life Science Academy introduction and get a feel for the learning experience built for CSIR NET Life Sciences and All State SET preparation.</p>
-    <ul class="video-intro-points">
-     <li>A structured journey across the Life Science syllabus</li>
-     <li>Concept-focused notes, scientific illustrations and practice</li>
-     <li>A free Unit 1 preview before you decide to subscribe</li>
-    </ul>
-   </div>
-   <figure class="academy-video">
-    <video controls playsinline preload="metadata" poster="/assets/hero-banner.webp" aria-label="Life Science Academy introduction video">
-     <source src="https://raw.githubusercontent.com/rahulthakurpatan/lifescienceacademyapp/1a57fb744c2779f31d5c6c49314b36ea817c915b/app/src/main/res/raw/intro_video.mp4" type="video/mp4">
-     Your browser does not support HTML video. You can still explore the Life Science Academy website and app.
-    </video>
-    <figcaption>Life Science Academy · Introduction video</figcaption>
-   </figure>
-  </div>
- </div>
-</section>
-<div class="wrap roadmap" aria-label="Curriculum roadmap"><div><strong>14</strong><span>Units</span></div><div><strong>97</strong><span>Subunits</span></div><div><strong>723</strong><span>Planned topics</span></div><div><strong>Unit 1</strong><span>Free preview</span></div></div>
-<section class="unit-showcase-section" id="unit-roadmap" aria-labelledby="unit-roadmap-title">
- <div class="wrap band">
-  <div class="unit-section-heading">
-   <p class="kicker">Explore the curriculum · 14 learning areas</p>
-   <h2 id="unit-roadmap-title">A closer look at every Life Science unit.</h2>
-   <p>Move from molecular foundations to whole-organism biology, ecology, computational approaches and modern biotechnology. Each unit below introduces the subject area and the concepts it brings together.</p>
-   <div class="unit-proof"><span><strong>14</strong> curriculum units</span><span><strong>97</strong> planned subunits</span><span><strong>723</strong> planned topics</span></div>
-  </div>
-  <div class="unit-showcase-grid">
-<article class="unit-showcase unit-free">
-  <div class="unit-art"><img src="/assets/units/unit_01_molecules.webp" alt="Life Science Academy Unit 01: Molecules" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 01</span><span class="unit-free-pill">START FREE</span></div>
-   <h3>Molecules</h3><p class="unit-description">The molecular foundation of life—how chemical structures, interactions and energy transformations make biological systems possible. This unit builds the language needed to understand processes at cellular and organismal levels.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Water, pH and buffers · Biomolecules and macromolecules · Enzymes, bioenergetics and metabolism</p>
-   <a class="unit-action" href="/download/#download">Explore Unit 1 free <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_02_cellular_organization.webp" alt="Life Science Academy Unit 02: Cellular Organization" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 02</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Cellular Organization</h3><p class="unit-description">Explore how cells are built, organized and maintained. Understand the relationship between cellular architecture, organelles, membranes and the dynamic cytoskeleton.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Membranes and transport · Organelles and cell structure · Cytoskeleton, cell cycle and cellular organization</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_03_fundamental_processes.webp" alt="Life Science Academy Unit 03: Fundamental Processes" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 03</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Fundamental Processes</h3><p class="unit-description">Study the core mechanisms that preserve, express and regulate genetic information, connecting DNA, RNA and protein function with cellular activity.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>DNA replication and repair · Transcription and translation · Gene regulation and protein processing</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_04_cell_signaling.webp" alt="Life Science Academy Unit 04: Cell Signaling" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 04</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Cell Signaling</h3><p class="unit-description">Understand how cells receive, interpret and respond to information. Follow signaling pathways from receptors and second messengers to coordinated cellular responses.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Receptors and signaling molecules · Second messengers and pathways · Cell cycle control, apoptosis and communication</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_05_developmental_biology.webp" alt="Life Science Academy Unit 05: Developmental Biology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 05</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Developmental Biology</h3><p class="unit-description">Discover how a single cell gives rise to an organized organism. Explore the principles that guide pattern formation, cell fate decisions, differentiation and development.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Gametogenesis and fertilization · Embryonic patterning and organogenesis · Stem cells, differentiation and development</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_06_plant_physiology.webp" alt="Life Science Academy Unit 06: Plant Physiology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 06</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Plant Physiology</h3><p class="unit-description">Examine how plants acquire resources, transport materials, grow and respond to their environment through integrated physiological systems.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Water relations and mineral nutrition · Photosynthesis and respiration · Plant growth regulators and stress responses</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_07_animal_physiology.webp" alt="Life Science Academy Unit 07: Animal Physiology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 07</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Animal Physiology</h3><p class="unit-description">Explore the integrated functions that sustain animal life, from cellular physiology to organ systems, homeostasis and responses to internal and external change.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Neural and endocrine regulation · Circulation, respiration and excretion · Digestion, immunity and homeostasis</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_08_inheritance_biology.webp" alt="Life Science Academy Unit 08: Inheritance Biology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 08</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Inheritance Biology</h3><p class="unit-description">Build a strong understanding of how biological information passes across generations and how genetic variation arises, is inherited and can be analyzed.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Mendelian and non-Mendelian inheritance · Linkage, mapping and chromosomes · Population, quantitative and molecular genetics</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_09_diversity_of_life.webp" alt="Life Science Academy Unit 09: Diversity of Life" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 09</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Diversity of Life</h3><p class="unit-description">Survey the breadth of biological diversity and the principles used to compare, classify and understand relationships among major groups of organisms.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Microbial and protistan diversity · Plant and fungal groups · Animal diversity, systematics and classification</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_10_ecology_behavioural_biology.webp" alt="Life Science Academy Unit 10: Ecology & Behavioural Biology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 10</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Ecology & Behavioural Biology</h3><p class="unit-description">Understand how organisms interact with one another and with their surroundings, from behavioural adaptations to populations, communities and ecosystems.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Behaviour and adaptations · Population and community ecology · Ecosystems, conservation and environmental change</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_11_bioinformatics_computational_biology.webp" alt="Life Science Academy Unit 11: Bioinformatics & Computational Biology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 11</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Bioinformatics & Computational Biology</h3><p class="unit-description">Learn how computational approaches help organize, compare and interpret biological information, turning large datasets into meaningful biological insight.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Biological databases and sequence analysis · Alignment, phylogeny and genomics · Structural and systems-level analysis</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_12_biochemical_engineering_industrial_biotechnology.webp" alt="Life Science Academy Unit 12: Biochemical Engineering & Industrial Biotechnology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 12</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Biochemical Engineering & Industrial Biotechnology</h3><p class="unit-description">Explore how biological systems and biochemical reactions are translated into controlled processes for research, manufacturing and industrial applications.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Bioreactors and process design · Fermentation and downstream processing · Scale-up, kinetics and industrial production</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_13_advances_in_biotechnology.webp" alt="Life Science Academy Unit 13: Advances in Biotechnology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 13</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Advances in Biotechnology</h3><p class="unit-description">Examine modern biotechnology tools and their applications in agriculture, medicine, industry and research, alongside the principles behind their use.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Recombinant DNA and genetic engineering · Genome editing and molecular tools · Applications in health, agriculture and industry</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-<article class="unit-showcase">
-  <div class="unit-art"><img src="/assets/units/unit_14_methods_in_biology.webp" alt="Life Science Academy Unit 14: Methods in Biology" width="960" height="540" loading="lazy" decoding="async"></div>
-  <div class="unit-body">
-   <div class="unit-meta"><span>UNIT 14</span><span class="unit-type">CURRICULUM</span></div>
-   <h3>Methods in Biology</h3><p class="unit-description">Build familiarity with the experimental and analytical methods used to investigate biological questions, evaluate evidence and interpret research findings.</p>
-   <p class="unit-topics"><strong>Explore key areas</strong><br>Microscopy and imaging · Molecular, biochemical and immunological techniques · Separation, analysis and experimental design</p>
-   <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
-  </div>
- </article>
-  </div>
-  <div class="unit-bottom-cta">
-   <div><strong>Start your preparation with a free preview.</strong><p>Explore Unit 1 in the Android app without signing in. Premium access is required for other restricted content.</p></div>
-   <a href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">Download Life Science Academy <span aria-hidden="true">↓</span></a>
-  </div>
-  <p class="unit-disclaimer">This is a curriculum overview. Detailed chapter availability and access may vary by app release; the descriptions introduce subject areas and are not a claim that every listed topic is currently published.</p>
- </div>
-</section>
+      <figure class="hero-visual">
+        <a class="hero-visual-link" href="#unit-roadmap" aria-label="Explore the 14-unit curriculum starting with Unit 1">
+          <img src="/assets/units/unit_01_molecules.webp" width="640" height="360" alt="Unit 1 — Molecules: molecular foundations of life" fetchpriority="high" decoding="async">
+        </a>
+        <figcaption>
+          <div class="hero-visual-meta">
+            <span>Unit 01 · Molecules</span>
+            <span class="pill-free">Free Preview</span>
+          </div>
+          <p>Water, pH &amp; buffers, biomolecules, enzyme kinetics, bioenergetics, and metabolism — open without signing in.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
 
-<section class="wrap band light-band" id="features" aria-labelledby="features-title"><div class="heading"><p class="kicker">Built for serious preparation</p><h2 id="features-title">Everything you need to study with purpose</h2><p>Make your preparation more systematic with structured learning resources, practical study tools and exam-oriented revision. Life Science Academy brings these together in one Android study companion for CSIR NET Life Sciences and State SET preparation.</p></div><div class="features feature-detail-grid">
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v15M3 4c3-1 6 0 9 2 3-2 6-3 9-2v15c-3-1-6 0-9 2-3-2-6-3-9-2z"/></svg></span><span class="feature-num" aria-hidden="true">01</span></div><h3>Structured study notes</h3><p>Build your understanding topic by topic rather than relying on isolated facts. Study available chapters in the context of the Academy’s unit and subunit structure.</p><ul><li>Concept-based explanations and chapter-wise reading</li><li>A clear route from foundations to advanced topics</li></ul></article>
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></span><span class="feature-num" aria-hidden="true">02</span></div><h3>Offline reading</h3><p>Read study material included in the installed app without needing a continuous internet connection. Make use of travel time, quiet study hours or limited connectivity.</p><ul><li>Packaged chapters available offline, subject to access</li><li>Internet required for sign-in, subscription and online verification</li></ul></article>
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16l5-6 4 3 5-7"/></svg></span><span class="feature-num" aria-hidden="true">03</span></div><h3>Track your progress</h3><p>Keep your preparation organised by marking chapter progress and revisiting bookmarked material. Use the learning dashboard to decide what to study or revise next.</p><ul><li>Chapter progress and bookmarks</li><li>Learning records maintained on the device; no cross-device sync promise</li></ul></article>
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8 11l2 2 5-5M8 17h8"/></svg></span><span class="feature-num" aria-hidden="true">04</span></div><h3>Exam-oriented practice</h3><p>Strengthen conceptual recall and analytical reasoning with Part B and Part C-style practice questions and explanations in available study chapters.</p><ul><li>Work through reasoning before checking answers</li><li>Use revision prompts and active recall where included</li></ul></article>
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3c0 9 14 9 14 18M19 3c0 9-14 9-14 18M7 6h10M7 18h10M9 10h6M9 14h6"/></svg></span><span class="feature-num" aria-hidden="true">05</span></div><h3>Scientific illustrations</h3><p>Connect written explanations to biological structures, processes and mechanisms. Available chapters use diagrams, tables, equations and examples where appropriate to the topic.</p><ul><li>Visual support for complex scientific concepts</li><li>Interpret scientific relationships and quantitative examples</li></ul></article>
-<article class="card feature-detail"><div class="feature-card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v11H4zM3 6h18v4H3zM12 6v15M12 6c-5 0-6-4-3-4 2 0 3 4 3 4s1-4 3-4c3 0 2 4-3 4z"/></svg></span><span class="feature-num" aria-hidden="true">06</span></div><h3>Explore before subscribing</h3><p>Open Unit 1 without signing in and evaluate the reading experience, explanations and study resources for yourself. Decide whether premium access suits your preparation.</p><ul><li>Free access to available Unit 1 material</li><li>Premium access to other available chapters requires activation</li></ul></article>
-</div><div class="features-foot"><div><strong>Know what you are getting.</strong><p>The curriculum roadmap includes planned topics as well as available chapters. Content and feature availability depend on the installed release. Practice material supports preparation; it does not guarantee examination results.</p></div><a class="inline-link" href="#download">Explore Unit 1 in the app <span aria-hidden="true">→</span></a></div></section>
-<section class="section-shell " id="benefits"><div class="wrap band"><div class="visual-grid "><div class="visual-copy"><p class="kicker">01 / Premium learning</p><h2>Complete premium benefits</h2><p>Detailed scientific notes, visual explanations, practice and revision resources, with offline reading for packaged chapters.</p><div class="price-panel"><strong>₹299</strong><span>12 months premium access · planned single payment</span></div><a class="inline-link" href="#download">Explore Unit 1 free</a></div><figure data-banner="benefits"><a class="banner-link" href="assets/benefits-banner.webp" target="_blank" rel="noopener" aria-label="Open 01 / Premium learning illustration at full size"><img src="assets/benefits-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Complete premium benefits — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
-<section class="section-shell alt" id="study"><div class="wrap band"><div class="visual-grid reverse"><div class="visual-copy"><p class="kicker">02 / Smart study</p><h2>Smart study. Deeper understanding.</h2><p>Learn from detailed explanations, scientific illustrations, Part B and Part C practice and revision material.</p><ul class="mini-list"><li>Chapter-wise navigation and reading tools</li><li>Practice questions with explanations</li><li>Offline reading of packaged chapters</li></ul></div><figure data-banner="study"><a class="banner-link" href="assets/study-banner.webp" target="_blank" rel="noopener" aria-label="Open 02 / Smart study illustration at full size"><img src="assets/study-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Smart study. Deeper understanding. — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
-<section class="section-shell " id="curriculum"><div class="wrap band"><div class="visual-grid "><div class="visual-copy"><p class="kicker">03 / Structured syllabus</p><h2>A clear path through the syllabus.</h2><p>Navigate the planned 14-unit, 97-subunit, 723-topic curriculum. Unit 1 is available for evaluation before subscribing.</p><a class="inline-link" href="#download">Explore the app</a></div><figure data-banner="curriculum"><a class="banner-link" href="assets/syllabus-banner.webp" target="_blank" rel="noopener" aria-label="Open 03 / Structured syllabus illustration at full size"><picture><source media="(min-width: 900px)" srcset="assets/redesign/syllabus-desktop.webp"><img src="assets/syllabus-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="A clear path through the syllabus. — illustrative app preview"></picture></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
+  <!-- Stats Strip -->
+  <div class="stats-strip" aria-label="Curriculum overview stats">
+    <div class="wrap stats-grid">
+      <div class="stat-item"><strong>14</strong><span>Curriculum Units</span></div>
+      <div class="stat-item"><strong>97</strong><span>Planned Subunits</span></div>
+      <div class="stat-item"><strong>723</strong><span>Planned Topics</span></div>
+      <div class="stat-item"><strong>Unit 1</strong><span>Free Forever Preview</span></div>
+    </div>
+  </div>
 
-<section class="section-shell alt" id="profile"><div class="wrap band"><div class="visual-grid reverse"><div class="visual-copy"><p class="kicker">04 / Student dashboard</p><h2>Track your progress.</h2><p>Keep track of your learning journey, select your target examination and review your access in the app.</p><p class="preview-label" style="margin-top:12px">Progress and access screens may vary by release.</p></div><figure data-banner="progress"><a class="banner-link" href="assets/profile-banner.webp" target="_blank" rel="noopener" aria-label="Open 04 / Student dashboard illustration at full size"><img src="assets/profile-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Track your progress. — illustrative app preview"></a><figcaption>Illustrative app preview · actual interface and available features may vary by release.</figcaption></figure></div></div></section>
-<section class="wrap band light-band" id="download"><div class="heading"><p class="kicker">Official distribution</p><h2>Download &amp; installation</h2><p>Download the permanently signed Android 4.5.1 release directly from the official GitHub release.</p></div><div class="split"><article class="card release"><h3>Android release</h3><dl><div><dt>Distribution</dt><dd>Direct APK</dd></div><div><dt>Release version</dt><dd>4.5.1 (21)</dd></div><div><dt>APK size</dt><dd>95.59 MB</dd></div><div><dt>Availability</dt><dd>Signed production build</dd></div><div><dt>SHA-256 checksum</dt><dd><a href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/SHA256SUMS.txt">SHA256SUMS.txt</a></dd></div></dl><a class="download release-download" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">Download App · 95.59 MB</a><p class="hint">Verified permanent signature. SHA-256:<br><code class="apk-hash">f03c22f673ac25ec3be4dc7886047e74d9f48f29f0006e7cba6aa16f8172a432</code><br>V4.5.1 permanently signed production build. Review installation prompts carefully; subscription and online services require connectivity.</p></article><article class="card steps"><h3>How to install</h3><ol><li><strong>Download</strong> the signed Android APK using the official download button.</li><li><strong>Verify</strong> that the file came from the official Academy distribution source.</li><li><strong>Open</strong> the APK in your Android downloads and review the installation prompt.</li><li><strong>Install and launch</strong> only if you trust the source. Explore the free preview before subscribing.</li></ol><p class="warn">Android may request permission for the particular download source. Keep Play Protect enabled and do not ignore security warnings. Turn off source-specific install permission after installation if enabled.</p></article></div></section>
-<section class="wrap band white-band" id="faq"><div class="heading"><p class="kicker">Help &amp; information</p><h2>Frequently asked questions</h2></div><details><summary>Can I use the app without internet?</summary><p>Packaged chapters are intended for offline study. Sign-in, subscription activation and any online services require connectivity.</p></details><details><summary>Do I need to pay to explore the app?</summary><p>Unit 1 is designed to be available without sign-in. Premium content requires the appropriate entitlement.</p></details><details><summary>How will I receive updates?</summary><p>Approved Android releases are provided through this distribution page. Updates must use the same package and signing identity.</p></details><details><summary>Is this download page private?</summary><p>This is a public direct-download preview. A private link by itself is not access control. Restricted distribution will require an authenticated download service or other access-controlled delivery.</p></details><aside class="notice"><strong>V4.5.1 signed release</strong>The signed APK is provided via GitHub Releases. This website collects no payment, account or personal information.</aside></section>
-</main><div id="site-footer" class="shared-fallback"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy policy</a></div><script src="/assets/js/footer.js"></script>
-<script>
-(()=>{'use strict';
-const root='assets/redesign/',wide=matchMedia('(min-width: 900px)');
-let manifest={};
-const figures=[...document.querySelectorAll('figure[data-banner]')];
-function apply(fig){const entry=manifest[fig.dataset.banner];if(!entry)return;const file=wide.matches?entry.desktop:entry.mobile;if(typeof file!=='string'||!(/^[a-z0-9-]+\.webp$/).test(file))return;
-const img=fig.querySelector('img'),link=fig.querySelector('a'),url=root+file;if(img.getAttribute('src')===url)return;
-const probe=new Image();probe.onload=()=>{if((wide.matches?entry.desktop:entry.mobile)!==file)return;img.width=probe.naturalWidth;img.height=probe.naturalHeight;img.src=url;link.href=url;};probe.src=url;}
-fetch(root+'manifest.json').then(r=>r.ok?r.json():null).then(data=>{if(!data||typeof data!=='object')return;manifest=data;if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){apply(e.target);observer.unobserve(e.target)}},{rootMargin:'250px'});figures.forEach(f=>observer.observe(f));}else figures.forEach(apply);}).catch(()=>{});
-if(wide.addEventListener)wide.addEventListener('change',()=>figures.forEach(apply));
-})();
-</script>
+  <!-- Intro Video -->
+  <section class="section-band section-surface" id="intro-video" aria-labelledby="intro-video-title">
+    <div class="wrap video-grid reveal">
+      <div class="video-copy">
+        <p class="kicker">Inside the Academy</p>
+        <h2 id="intro-video-title">See where your learning journey begins.</h2>
+        <p>Take a quick look at the Life Science Academy experience built specifically for CSIR NET Life Sciences and All State SET preparation.</p>
+        <ul class="check-list">
+          <li>Structured roadmap from molecules to methods in biology</li>
+          <li>Concept-focused notes, scientific diagrams, and active recall</li>
+          <li>Try Unit 1 free before choosing premium access</li>
+        </ul>
+      </div>
+      <figure class="video-frame">
+        <video controls playsinline preload="metadata" poster="/assets/hero-banner.webp" aria-label="Life Science Academy introduction video">
+          <source src="/media/intro_video.mp4" type="video/mp4">
+          Your browser does not support HTML video. You can still explore the Life Science Academy website and app.
+        </video>
+        <figcaption>Life Science Academy · Official introduction video</figcaption>
+      </figure>
+    </div>
+  </section>
 
+  <!-- Interactive 14-Unit Explorer -->
+  <section class="section-band" id="unit-roadmap" aria-labelledby="unit-roadmap-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="kicker">Curriculum Explorer · 14 Units</p>
+        <h2 id="unit-roadmap-title">A closer look at every Life Science unit.</h2>
+        <p>Filter by subject area or search any topic to preview the full roadmap from molecular foundations to modern biotechnology.</p>
+      </div>
+
+      <div class="unit-toolbar">
+        <div class="filter-pills" role="group" aria-label="Filter units by category">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All 14</button>
+          <button class="filter-pill" type="button" data-filter="molecular" aria-pressed="false">Molecular &amp; Cell</button>
+          <button class="filter-pill" type="button" data-filter="organismal" aria-pressed="false">Organismal</button>
+          <button class="filter-pill" type="button" data-filter="genetics" aria-pressed="false">Genetics &amp; Ecology</button>
+          <button class="filter-pill" type="button" data-filter="biotech" aria-pressed="false">Biotech &amp; Methods</button>
+        </div>
+        <div class="unit-search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="unit-search" id="unit-search" type="search" placeholder="Search units or topics..." aria-label="Search curriculum units or topics">
+        </div>
+      </div>
+
+      <div class="unit-grid" id="unit-grid">
+        <article class="unit-card unit-free" data-category="molecular">
+          <div class="unit-art"><img src="/assets/units/unit_01_molecules.webp" alt="Unit 01: Molecules" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 01</span><span class="pill-free">Start Free</span></div>
+            <h3>Molecules</h3>
+            <p class="unit-desc">The molecular foundation of life—how chemical structures, interactions, and energy transformations power biological systems.</p>
+            <p class="unit-topics">Water, pH &amp; buffers · Biomolecules · Enzymes, bioenergetics &amp; metabolism</p>
+            <a class="unit-action" href="/download/">Explore Unit 1 free <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="molecular">
+          <div class="unit-art"><img src="/assets/units/unit_02_cellular_organization.webp" alt="Unit 02: Cellular Organization" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 02</span><span class="pill-neutral">Molecular</span></div>
+            <h3>Cellular Organization</h3>
+            <p class="unit-desc">How cells are built, organized, and maintained across membranes, organelles, transport pathways, and cytoskeleton.</p>
+            <p class="unit-topics">Membranes &amp; transport · Organelles · Cytoskeleton &amp; cell cycle</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="molecular">
+          <div class="unit-art"><img src="/assets/units/unit_03_fundamental_processes.webp" alt="Unit 03: Fundamental Processes" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 03</span><span class="pill-neutral">Molecular</span></div>
+            <h3>Fundamental Processes</h3>
+            <p class="unit-desc">Core mechanisms that preserve, express, and regulate genetic information connecting DNA, RNA, and proteins.</p>
+            <p class="unit-topics">DNA replication &amp; repair · Transcription &amp; translation · Gene regulation</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="molecular">
+          <div class="unit-art"><img src="/assets/units/unit_04_cell_signaling.webp" alt="Unit 04: Cell Signaling" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 04</span><span class="pill-neutral">Molecular</span></div>
+            <h3>Cell Signaling</h3>
+            <p class="unit-desc">Follow signaling pathways from receptors and second messengers to coordinated cellular responses and apoptosis.</p>
+            <p class="unit-topics">Receptors &amp; ligands · Second messengers · Apoptosis &amp; communication</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="organismal">
+          <div class="unit-art"><img src="/assets/units/unit_05_developmental_biology.webp" alt="Unit 05: Developmental Biology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 05</span><span class="pill-neutral">Organismal</span></div>
+            <h3>Developmental Biology</h3>
+            <p class="unit-desc">How a single cell gives rise to an organized organism through pattern formation, cell fate decisions, and differentiation.</p>
+            <p class="unit-topics">Gametogenesis &amp; fertilization · Embryonic patterning · Stem cells</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="organismal">
+          <div class="unit-art"><img src="/assets/units/unit_06_plant_physiology.webp" alt="Unit 06: Plant Physiology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 06</span><span class="pill-neutral">Organismal</span></div>
+            <h3>Plant Physiology</h3>
+            <p class="unit-desc">How plants acquire resources, photosynthesize, transport nutrients, grow, and adapt to environmental stress.</p>
+            <p class="unit-topics">Water relations &amp; minerals · Photosynthesis · Plant hormones &amp; stress</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="organismal">
+          <div class="unit-art"><img src="/assets/units/unit_07_animal_physiology.webp" alt="Unit 07: Animal Physiology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 07</span><span class="pill-neutral">Organismal</span></div>
+            <h3>Animal Physiology</h3>
+            <p class="unit-desc">Integrated functions sustaining animal life—from neural and endocrine control to organ systems and homeostasis.</p>
+            <p class="unit-topics">Neural &amp; endocrine control · Circulation &amp; respiration · Immunity</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="genetics">
+          <div class="unit-art"><img src="/assets/units/unit_08_inheritance_biology.webp" alt="Unit 08: Inheritance Biology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 08</span><span class="pill-neutral">Genetics</span></div>
+            <h3>Inheritance Biology</h3>
+            <p class="unit-desc">How biological information passes across generations and how genetic variation arises, maps, and evolves.</p>
+            <p class="unit-topics">Mendelian &amp; non-Mendelian · Linkage &amp; mapping · Population genetics</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="genetics">
+          <div class="unit-art"><img src="/assets/units/unit_09_diversity_of_life.webp" alt="Unit 09: Diversity of Life" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 09</span><span class="pill-neutral">Ecology</span></div>
+            <h3>Diversity of Life</h3>
+            <p class="unit-desc">Compare, classify, and understand evolutionary relationships across microbes, plants, fungi, and animals.</p>
+            <p class="unit-topics">Microbial diversity · Plant &amp; fungal groups · Animal systematics</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="genetics">
+          <div class="unit-art"><img src="/assets/units/unit_10_ecology_behavioural_biology.webp" alt="Unit 10: Ecology &amp; Behavioural Biology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 10</span><span class="pill-neutral">Ecology</span></div>
+            <h3>Ecology &amp; Behavioural Biology</h3>
+            <p class="unit-desc">Interactions among organisms and their environment—from behaviour and adaptations to ecosystems and conservation.</p>
+            <p class="unit-topics">Behavioural adaptations · Population ecology · Conservation biology</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="biotech">
+          <div class="unit-art"><img src="/assets/units/unit_11_bioinformatics_computational_biology.webp" alt="Unit 11: Bioinformatics &amp; Computational Biology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 11</span><span class="pill-neutral">Biotech</span></div>
+            <h3>Bioinformatics &amp; Computational Biology</h3>
+            <p class="unit-desc">Computational approaches that organize, align, and interpret biological sequences, structures, and genomes.</p>
+            <p class="unit-topics">Biological databases · Alignment &amp; phylogeny · Genomics &amp; systems</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="biotech">
+          <div class="unit-art"><img src="/assets/units/unit_12_biochemical_engineering_industrial_biotechnology.webp" alt="Unit 12: Biochemical Engineering &amp; Industrial Biotechnology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 12</span><span class="pill-neutral">Biotech</span></div>
+            <h3>Biochemical Engineering &amp; Industrial Biotech</h3>
+            <p class="unit-desc">Translating biological systems into controlled industrial processes, fermentation, kinetics, and downstream recovery.</p>
+            <p class="unit-topics">Bioreactors &amp; process design · Fermentation · Scale-up &amp; kinetics</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="biotech">
+          <div class="unit-art"><img src="/assets/units/unit_13_advances_in_biotechnology.webp" alt="Unit 13: Advances in Biotechnology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 13</span><span class="pill-neutral">Biotech</span></div>
+            <h3>Advances in Biotechnology</h3>
+            <p class="unit-desc">Modern biotechnology tools and real-world applications in agriculture, healthcare, diagnostics, and research.</p>
+            <p class="unit-topics">Recombinant DNA · Genome editing · Medical &amp; agri-biotech</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="unit-card" data-category="biotech">
+          <div class="unit-art"><img src="/assets/units/unit_14_methods_in_biology.webp" alt="Unit 14: Methods in Biology" width="640" height="360" loading="lazy" decoding="async"></div>
+          <div class="unit-body">
+            <div class="unit-meta"><span>UNIT 14</span><span class="pill-neutral">Methods</span></div>
+            <h3>Methods in Biology</h3>
+            <p class="unit-desc">Experimental and analytical methods used to investigate biological questions, quantify evidence, and interpret data.</p>
+            <p class="unit-topics">Microscopy &amp; imaging · Molecular techniques · Separation &amp; design</p>
+            <a class="unit-action" href="/download/">Explore in the app <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="unit-empty" id="unit-empty" hidden>No units matched your search. Try clearing the filter or searching another keyword like “enzymes” or “ecology”.</p>
+
+      <div class="unit-controls-foot">
+        <button class="btn-secondary" type="button" id="toggle-all-units" aria-expanded="false">Show all 14 units</button>
+        <a class="inline-link" style="margin-top:0" href="/units/">Open full curriculum page →</a>
+      </div>
+
+      <div class="unit-cta-banner reveal">
+        <div>
+          <h3>Start your preparation with a free preview.</h3>
+          <p>Explore Unit 1 inside the Android app without signing in. Other units depend on availability and premium entitlement.</p>
+        </div>
+        <a class="btn-primary" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">Download Android App ↓</a>
+      </div>
+      <p class="unit-disclaimer">Curriculum overview includes planned topics as well as published chapters. Availability may vary by app release.</p>
+    </div>
+  </section>
+
+  <!-- Interactive Mini Quiz -->
+  <section class="section-band section-surface-alt" id="practice-quiz" aria-labelledby="quiz-title">
+    <div class="wrap quiz-layout reveal">
+      <div>
+        <p class="kicker">Try Before You Download</p>
+        <h2 id="quiz-title">Test your CSIR NET instincts in 60 seconds.</h2>
+        <p style="font-size:16px;color:var(--muted);line-height:1.68;margin:0 0 18px">Practice three conceptual Part B &amp; C style questions from Units 1, 3, and 6—with instant scientific explanations after every pick.</p>
+        <ul class="check-list">
+          <li>Instant concept feedback, zero sign-up</li>
+          <li>Built around high-yield CSIR NET topics</li>
+          <li>Full explained question sets inside the app</li>
+        </ul>
+      </div>
+      <div class="quiz-card" id="quiz-widget" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="section-band" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Built for Serious Preparation</p>
+        <h2 id="features-title">Everything you need to study with purpose.</h2>
+        <p>Systematic learning resources, practical study tools, and exam-oriented revision combined into one focused Android study companion.</p>
+      </div>
+      <div class="features-grid reveal">
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v15M3 4c3-1 6 0 9 2 3-2 6-3 9-2v15c-3-1-6 0-9 2-3-2-6-3-9-2z"/></svg></span>
+            <span class="feature-num">01</span>
+          </div>
+          <h3>Structured study notes</h3>
+          <p>Build understanding topic by topic inside the Academy’s unit and subunit structure rather than relying on scattered facts.</p>
+          <ul class="feature-meta-list"><li>Concept-based chapter reading</li><li>Foundations to advanced flow</li></ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></span>
+            <span class="feature-num">02</span>
+          </div>
+          <h3>Offline reading</h3>
+          <p>Read packaged chapters anytime without continuous internet—ideal for travel, quiet libraries, or weak connectivity.</p>
+          <ul class="feature-meta-list"><li>Packaged chapters available offline</li><li>Internet needed only for sign-in &amp; sync</li></ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16l5-6 4 3 5-7"/></svg></span>
+            <span class="feature-num">03</span>
+          </div>
+          <h3>Track your progress</h3>
+          <p>Mark completed chapters, revisit bookmarked concepts, and stay clear on what to study or revise next.</p>
+          <ul class="feature-meta-list"><li>Chapter completion &amp; bookmarks</li><li>Stored locally on your device</li></ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8 11l2 2 5-5M8 17h8"/></svg></span>
+            <span class="feature-num">04</span>
+          </div>
+          <h3>Exam-oriented practice</h3>
+          <p>Sharpen analytical reasoning with Part B and Part C style questions paired with step-by-step explanations.</p>
+          <ul class="feature-meta-list"><li>Active recall &amp; revision prompts</li><li>Reasoning before revealing answers</li></ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3c0 9 14 9 14 18M19 3c0 9-14 9-14 18M7 6h10M7 18h10M9 10h6M9 14h6"/></svg></span>
+            <span class="feature-num">05</span>
+          </div>
+          <h3>Scientific illustrations</h3>
+          <p>Connect theory to biological structures, pathways, equations, and quantitative examples with clear visuals.</p>
+          <ul class="feature-meta-list"><li>Diagrams, tables &amp; mechanisms</li><li>Built for quick visual revision</li></ul>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-top">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v11H4zM3 6h18v4H3zM12 6v15"/></svg></span>
+            <span class="feature-num">06</span>
+          </div>
+          <h3>Explore before subscribing</h3>
+          <p>Open Unit 1 without creating an account and judge the reading quality yourself before deciding on premium access.</p>
+          <ul class="feature-meta-list"><li>Free access to available Unit 1</li><li>Transparent single annual plan</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Showcase Alternating Bands -->
+  <section class="section-band section-surface" id="benefits">
+    <div class="wrap showcase-grid reveal">
+      <div class="showcase-copy">
+        <p class="kicker">01 · Premium Learning</p>
+        <h2>Complete premium benefits.</h2>
+        <p>Detailed scientific notes, visual explanations, practice questions, and revision tools — with offline reading for packaged chapters.</p>
+        <div class="price-card">
+          <strong>₹299</strong>
+          <span>12 months premium access · planned single payment</span>
+        </div>
+        <a class="inline-link" href="#download">Explore Unit 1 free →</a>
+      </div>
+      <figure class="showcase-figure" data-banner="benefits">
+        <a class="banner-link" href="assets/benefits-banner.webp" target="_blank" rel="noopener" aria-label="Open Premium learning preview at full size">
+          <img src="assets/benefits-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Complete premium benefits — illustrative app preview">
+        </a>
+        <figcaption>Illustrative app preview · actual interface and features may vary by release.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-band" id="study">
+    <div class="wrap showcase-grid reverse reveal">
+      <div class="showcase-copy">
+        <p class="kicker">02 · Smart Study</p>
+        <h2>Smart study. Deeper understanding.</h2>
+        <p>Learn from clear explanations, scientific illustrations, Part B and Part C practice, and focused revision material.</p>
+        <ul class="check-list">
+          <li>Chapter-wise navigation and clean reading tools</li>
+          <li>Practice questions with concise explanations</li>
+          <li>Offline reading for packaged chapters</li>
+        </ul>
+      </div>
+      <figure class="showcase-figure" data-banner="study">
+        <a class="banner-link" href="assets/study-banner.webp" target="_blank" rel="noopener" aria-label="Open Smart study preview at full size">
+          <img src="assets/study-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Smart study — illustrative app preview">
+        </a>
+        <figcaption>Illustrative app preview · actual interface and features may vary by release.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-band section-surface" id="curriculum">
+    <div class="wrap showcase-grid reveal">
+      <div class="showcase-copy">
+        <p class="kicker">03 · Structured Syllabus</p>
+        <h2>A clear path through the syllabus.</h2>
+        <p>Navigate the planned 14-unit, 97-subunit, 723-topic curriculum without losing track of what matters most for your exam.</p>
+        <a class="inline-link" href="/units/">View full 14-unit roadmap →</a>
+      </div>
+      <figure class="showcase-figure" data-banner="curriculum">
+        <a class="banner-link" href="assets/syllabus-banner.webp" target="_blank" rel="noopener" aria-label="Open Structured syllabus preview at full size">
+          <picture>
+            <source media="(min-width: 900px)" srcset="assets/redesign/syllabus-desktop.webp">
+            <img src="assets/syllabus-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Structured syllabus — illustrative app preview">
+          </picture>
+        </a>
+        <figcaption>Illustrative app preview · actual interface and features may vary by release.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-band" id="profile">
+    <div class="wrap showcase-grid reverse reveal">
+      <div class="showcase-copy">
+        <p class="kicker">04 · Student Dashboard</p>
+        <h2>Track your progress.</h2>
+        <p>Keep track of your learning journey, select your target examination, and review your access cleanly inside the app.</p>
+        <a class="inline-link" href="/blog/csir-net-life-sciences-study-plan/">Read CSIR NET study plan →</a>
+      </div>
+      <figure class="showcase-figure" data-banner="progress">
+        <a class="banner-link" href="assets/profile-banner.webp" target="_blank" rel="noopener" aria-label="Open Student dashboard preview at full size">
+          <img src="assets/profile-banner.webp" width="1439" height="810" loading="lazy" decoding="async" alt="Student dashboard — illustrative app preview">
+        </a>
+        <figcaption>Illustrative app preview · progress screens may vary by release.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Download & Install -->
+  <section class="section-band section-surface" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Official Distribution</p>
+        <h2 id="download-title">Download &amp; installation.</h2>
+        <p>Get the permanently signed Android 4.5.1 production APK directly from the official GitHub release.</p>
+      </div>
+      <div class="download-grid reveal">
+        <article class="dl-card">
+          <h3>Android release details</h3>
+          <dl class="spec-list">
+            <div><dt>Distribution</dt><dd>Direct Signed APK</dd></div>
+            <div><dt>Version</dt><dd>4.5.1 (21)</dd></div>
+            <div><dt>File size</dt><dd>95.59 MB</dd></div>
+            <div><dt>Checksum file</dt><dd><a href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/SHA256SUMS.txt">SHA256SUMS.txt</a></dd></div>
+          </dl>
+          <a class="btn-primary" href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>
+            Download App · 95.59 MB
+          </a>
+          <div class="hash-box">
+            <div class="hash-box-head">
+              <span>SHA-256 checksum</span>
+              <button class="copy-hash-btn" type="button" id="copy-hash-btn">Copy</button>
+            </div>
+            <code class="apk-hash" id="apk-hash-text">f03c22f673ac25ec3be4dc7886047e74d9f48f29f0006e7cba6aa16f8172a432</code>
+          </div>
+        </article>
+
+        <article class="dl-card">
+          <h3>How to install safely</h3>
+          <ol class="install-steps">
+            <li><div><strong>Download</strong> the signed Android APK using the official button.</div></li>
+            <li><div><strong>Verify</strong> it came from <code>lifescienceacademy.org.in</code> or our official GitHub Release.</div></li>
+            <li><div><strong>Open</strong> the APK from your Downloads folder and review Android’s installation prompt.</div></li>
+            <li><div><strong>Install &amp; launch</strong> to explore Unit 1 free with no account required.</div></li>
+          </ol>
+          <p class="safety-note">Keep Google Play Protect enabled. If Android asks for source-specific install permission, review it carefully and turn it back off after installing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Help &amp; Information</p>
+        <h2 id="faq-title">Frequently asked questions.</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Can I use the app without internet?</summary>
+          <p class="faq-answer">Packaged chapters are intended for offline study. Sign-in, subscription activation, and online verification require connectivity.</p>
+        </details>
+        <details>
+          <summary>Do I need to pay to explore the app?</summary>
+          <p class="faq-answer">Unit 1 is designed to be available without signing in. Premium access applies to other restricted chapters and releases.</p>
+        </details>
+        <details>
+          <summary>How will I receive future updates?</summary>
+          <p class="faq-answer">Approved Android releases are published through this distribution portal and our official GitHub Releases using the same signing identity.</p>
+        </details>
+        <details>
+          <summary>Does this APK work on iPhone or Windows PC?</summary>
+          <p class="faq-answer">No. This download is an Android APK installer only, not an iOS or desktop application.</p>
+        </details>
+      </div>
+      <aside class="release-notice reveal">
+        <strong>V4.5.1 permanently signed release</strong>
+        The signed APK is distributed via GitHub Releases. This website collects no payment, account, or personal information.
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div class="mobile-sticky-cta" id="mobile-sticky-cta" aria-label="Quick app download">
+  <div>
+    <strong>Life Science Academy</strong>
+    <span>Unit 1 Free · APK v4.5.1</span>
+  </div>
+  <a href="https://github.com/rahulthakurpatan/lifescienceacademyhost/releases/download/v4.5.1/Life-Science-Academy-4.5.1.apk">Download ↓</a>
+</div>
+
+<div id="site-footer" class="shared-fallback"><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy policy</a></div>
+<script src="/assets/js/footer.js"></script>
+<script src="/assets/js/home.js"></script>
 </body>
 </html>
