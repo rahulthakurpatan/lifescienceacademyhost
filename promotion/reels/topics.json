@@ -1,0 +1,122 @@
+{
+  "fact": [
+    {
+      "title": "CELL MEMBRANE",
+      "hook": "Cell membrane सिर्फ एक boundary नहीं है!",
+      "points": [
+        "यह phospholipid bilayer से बनी होती है।",
+        "Hydrophilic heads बाहर की ओर रहते हैं।",
+        "Hydrophobic tails अंदर की ओर रहती हैं।",
+        "Membrane transport को regulate करती है।"
+      ],
+      "script": "क्या आप जानते हैं, cell membrane सिर्फ cell की बाहरी boundary नहीं है? यह मुख्य रूप से phospholipid bilayer से बनी होती है। इसके hydrophilic heads aqueous environment की ओर और hydrophobic tails अंदर की ओर रहती हैं। Membrane selective permeability दिखाती है और substances के transport को regulate करती है। ऐसे ही Life Science concepts के लिए Life Science Academy को follow करें।",
+      "caption": "Cell membrane के structure और function को एक बार फिर revise करें। #LifeScience #CSIRNET #CellBiology #LifeScienceAcademy"
+    },
+    {
+      "title": "DNA REPLICATION",
+      "hook": "DNA replication में accuracy कैसे बनी रहती है?",
+      "points": [
+        "DNA polymerase नए nucleotides जोड़ता है।",
+        "Base pairing specificity देती है।",
+        "Proofreading कई गलतियों को सुधारती है।",
+        "Replication सामान्यतः semi-conservative है।"
+      ],
+      "script": "DNA replication को semi-conservative कहा जाता है, क्योंकि बनने वाले हर DNA molecule में एक parental strand और एक newly synthesized strand होती है। DNA polymerase complementary nucleotides जोड़ता है और proofreading इसकी accuracy बढ़ाने में मदद करती है। CSIR NET Life Science की तैयारी में ऐसे molecular biology concepts बहुत महत्वपूर्ण हैं।",
+      "caption": "Semi-conservative replication को याद रखें। #MolecularBiology #CSIRNETLifeScience #DNAReplication"
+    },
+    {
+      "title": "MITOCHONDRIA",
+      "hook": "Mitochondria को powerhouse क्यों कहते हैं?",
+      "points": [
+        "यह aerobic respiration में भूमिका निभाता है।",
+        "Electron transport chain inner membrane पर होती है।",
+        "ATP synthase proton gradient का उपयोग करता है।",
+        "Mitochondria का अपना DNA भी होता है।"
+      ],
+      "script": "Mitochondria को cell का powerhouse कहा जाता है, क्योंकि यह aerobic respiration के दौरान ATP synthesis में महत्वपूर्ण भूमिका निभाता है। Electron transport chain inner mitochondrial membrane पर स्थित होती है। इससे बनने वाला proton gradient ATP synthase को ATP बनाने में मदद करता है। Mitochondria में अपना genetic material भी पाया जाता है।",
+      "caption": "Mitochondria के structure और ATP synthesis को revise करें। #CellBiology #CSIRNET #Biochemistry"
+    }
+  ],
+  "mcq": [
+    {
+      "title": "CSIR NET QUICK MCQ",
+      "hook": "एक सवाल, अपना concept check कीजिए!",
+      "points": [
+        "Enzyme का active site किससे bind करता है?",
+        "A. Substrate",
+        "B. Product",
+        "C. Cofactor only",
+        "D. Inhibitor only",
+        "सही उत्तर: A — Substrate"
+      ],
+      "script": "आज का Life Science MCQ। Enzyme का active site सामान्यतः किस molecule से bind करता है? Option A substrate, B product, C केवल cofactor, या D केवल inhibitor। सही उत्तर है Option A, substrate। Active site पर substrate binding के बाद enzyme-substrate complex बनता है। अपनी तैयारी check करने के लिए ऐसे सवाल रोज़ solve करें।",
+      "caption": "आपका answer क्या था? Comment में बताइए। #CSIRNET #LifeScienceMCQ #Biochemistry"
+    },
+    {
+      "title": "GENETICS MCQ",
+      "hook": "Genetics का यह सवाल solve कर सकते हैं?",
+      "points": [
+        "A heterozygote में कौन-से alleles होते हैं?",
+        "A. समान alleles",
+        "B. अलग alleles",
+        "C. कोई allele नहीं",
+        "D. केवल recessive",
+        "सही उत्तर: B — अलग alleles"
+      ],
+      "script": "आज का Genetics MCQ। Heterozygous individual में किसी gene के कौन-से alleles होते हैं? सही उत्तर है Option B, अलग alleles। उदाहरण के लिए Aa genotype heterozygous है, जबकि AA और aa homozygous genotypes हैं। इस basic distinction को याद रखें।",
+      "caption": "Heterozygous और homozygous में अंतर बताइए। #Genetics #CSIRNETPreparation #LifeScience"
+    },
+    {
+      "title": "ECOLOGY MCQ",
+      "hook": "Ecology का quick revision challenge!",
+      "points": [
+        "एक trophic level से अगले तक energy transfer?",
+        "A. 100%",
+        "B. लगभग 10%",
+        "C. 50%",
+        "D. 1% हमेशा",
+        "सही उत्तर: B — लगभग 10% (औसत नियम)"
+      ],
+      "script": "Ecology का सवाल। Trophic level से अगले trophic level तक औसतन कितनी energy transfer होती है? सामान्य ecological 10 percent law के अनुसार लगभग 10 percent energy अगले level तक पहुँचती है। ध्यान रखें कि यह एक सामान्यीकृत ecological rule है, हर ecosystem में exact fixed value नहीं।",
+      "caption": "10 percent law को समझें, रटें नहीं। #Ecology #CSIRNET #LifeScienceMCQ"
+    }
+  ],
+  "app": [
+    {
+      "title": "SMART STUDY WITH LSA",
+      "hook": "CSIR NET Life Science की तैयारी कर रहे हैं?",
+      "points": [
+        "Structured syllabus-based learning",
+        "Concept-focused study notes",
+        "Practice और revision पर ध्यान",
+        "Life Science Academy के साथ सीखें"
+      ],
+      "script": "CSIR NET Life Science और State SET की तैयारी को व्यवस्थित बनाइए। Life Science Academy का उद्देश्य syllabus-based concepts, study notes और revision को एक जगह उपलब्ध कराना है। पहले उपलब्ध free learning content को explore करें और अपनी तैयारी के लिए सही study routine बनाएं। Details के लिए हमारी website पर जाएँ।",
+      "caption": "अपनी Life Science preparation को structured बनाइए। Website: https://rahulthakurpatan.github.io/lifescienceacademy/ #CSIRNET #StateSET #LifeScienceAcademy"
+    },
+    {
+      "title": "WHY CONCEPTS MATTER",
+      "hook": "सिर्फ facts नहीं, concepts भी समझिए!",
+      "points": [
+        "Concept clarity बनाइए",
+        "Diagrams से revise कीजिए",
+        "MCQs से practice कीजिए",
+        "Regular revision रखिए"
+      ],
+      "script": "Life Science में अच्छे preparation के लिए केवल facts याद करना पर्याप्त नहीं है। Concepts को समझिए, diagrams के साथ revise कीजिए, MCQs solve कीजिए और नियमित रूप से गलतियों का analysis कीजिए। Life Science Academy पर उपलब्ध learning resources explore करें।",
+      "caption": "Concept clarity + practice + revision. यही आपकी study routine का आधार हो सकता है। #CSIRNETLifeScience #StudyTips"
+    },
+    {
+      "title": "START WITH FREE LEARNING",
+      "hook": "तैयारी शुरू करने के लिए पहला कदम उठाइए!",
+      "points": [
+        "LSA website खोलें",
+        "Available free content देखें",
+        "अपना syllabus plan बनाएँ",
+        "रोज़ थोड़ा सीखें, नियमित रहें"
+      ],
+      "script": "अगर आप CSIR NET Life Science या State SET की तैयारी शुरू कर रहे हैं, तो आज ही अपना syllabus plan बनाइए। Life Science Academy की website पर जाकर उपलब्ध free learning content explore करें। एक realistic timetable बनाएं और रोज़ consistent study करें।",
+      "caption": "आज से अपनी preparation को व्यवस्थित करें। https://rahulthakurpatan.github.io/lifescienceacademy/ #LifeScienceAcademy #CSIRNET"
+    }
+  ]
+}
